@@ -1,0 +1,1001 @@
+,Rental ID,Renter,Category,Rented_Item,Location,Membership Level,Status,Hours_Rented,Rate_Per_Hour(USD),Total_cost,Rented_Date,Return_Date
+0,R0001,Rudo Association,Action Cam,GoPro Hero 11,Davao,['Silver'],Returned,52,14.33,745.16,2026-08-28 04:39:22.653406,2026-08-30 08:39:22.653406
+1,R0002,Visual Arts Org,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Bronze'],Returned,72,9.58,689.76,2026-08-24 04:39:22.653406,2026-08-27 04:39:22.653406
+2,R0003,TechHub Inc.,Camera Gear,Sony A7 III,o,['Bronze'],Returned,24,10.29,246.96,2026-07-05 04:39:22.653406,2026-07-06 04:39:22.653406
+3,R0004,TechHub Inc.,Accessory,External Hard Drive,o,['Gold'],Returned,2,11.25,22.5,2026-10-18 04:39:22.653406,2026-10-18 06:39:22.653406
+4,R0005,Bright Films,Drone,Autel EVO II,o,['Silver'],Returned,38,1.51,57.38,2026-11-17 04:39:22.653406,2026-11-18 18:39:22.653406
+5,R0006,Anna Lopez,Camera Gear,Canon EOS R5,o,['Bronze'],Active,21,9.84,206.64,2026-07-10 04:39:22.653406,2026-07-11 01:39:22.653406
+6,R0007,Creative Studio,Camera Gear,Fujifilm X-T4,o,['Bronze'],Returned,22,1.6,35.2,2026-08-10 04:39:22.653406,2026-08-11 02:39:22.653406
+7,R0008,Visual Arts Org,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Bronze'],Returned,49,8.58,420.42,2026-10-30 04:39:22.653406,2026-11-01 05:39:22.653406
+8,R0009,Urban Vlogs,Action Cam,GoPro Hero 11,o,['Gold'],Active,60,6.45,387.0,2026-11-19 04:39:22.653406,2026-11-21 16:39:22.653406
+9,R0010,Media Group PH,Audio Gear,Rode NT-USB,o,['Bronze'],Returned,62,12.1,750.2,2026-07-03 04:39:22.653406,2026-07-05 18:39:22.653406
+10,R0011,Pixel Productions,Laptop,MacBook Pro 16,o,['Bronze'],Returned,55,14.77,812.35,2026-09-21 04:39:22.653406,2026-09-23 11:39:22.653406
+11,R0012,Visual Arts Org,Audio Gear,Rode NT-USB,o,['Silver'],Active,51,10.68,544.68,2026-07-25 04:39:22.653406,2026-07-27 07:39:22.653406
+12,R0013,Urban Vlogs,Drone,DJI Osmo,o,['Bronze'],Returned,39,1.68,65.52,2026-08-10 04:39:22.653406,2026-08-11 19:39:22.653406
+13,R0014,TechHub Inc.,Accessory,Memory Cards,o,['Bronze'],Active,60,9.1,546.0,2026-05-22 04:39:22.653406,2026-05-24 16:39:22.653406
+14,R0015,Maria Santos,Drone,DJI Mini 3,o,['Silver'],Returned,53,4.62,244.86,2026-08-13 04:39:22.653406,2026-08-15 09:39:22.653406
+15,R0016,Bright Films,Audio Gear,Blue Yeti,o,['Bronze'],Returned,60,3.15,189.0,2026-05-21 04:39:22.653406,2026-05-23 16:39:22.653406
+16,R0017,Maria Santos,Camera Gear,Canon EOS R5,o,['Bronze'],Returned,47,3.84,180.48,2026-08-02 04:39:22.653406,2026-08-04 03:39:22.653406
+17,R0018,Creative Studio,Accessory,External Hard Drive,o,['Bronze'],Active,36,3.96,142.56,2026-09-22 04:39:22.653406,2026-09-23 16:39:22.653406
+18,R0019,EventCo,Action Cam,GoPro Hero 11,o,['Bronze'],Returned,2,7.24,14.48,2026-07-06 04:39:22.653406,2026-07-06 06:39:22.653406
+19,R0020,Skyline Media,Audio Gear,Shure SM7B,o,['Bronze'],Returned,4,4.0,16.0,2026-11-20 04:39:22.653406,2026-11-20 08:39:22.653406
+20,R0021,Cinema Lab,Camera Gear,Nikon Z6,o,['Bronze'],Returned,18,11.96,215.28,2026-10-22 04:39:22.653406,2026-10-22 22:39:22.653406
+21,R0022,Pixel Productions,Accessory,Manfrotto Tripod,o,['Gold'],Returned,62,14.01,868.62,2026-08-16 04:39:22.653406,2026-08-18 18:39:22.653406
+22,R0023,Rudo Association,Laptop,Dell XPS 15,o,['Bronze'],Overdue,48,5.91,283.68,2026-12-05 04:39:22.653406,2026-12-07 04:39:22.653406
+23,R0024,Urban Vlogs,Audio Gear,Shure SM7B,o,['Gold'],Returned,62,5.89,365.18,2026-12-07 04:39:22.653406,2026-12-09 18:39:22.653406
+24,R0025,Creative Studio,Drone,DJI Mini 3,o,['Silver'],Overdue,53,9.42,499.26,2026-12-16 04:39:22.653406,2026-12-18 09:39:22.653406
+25,R0026,Skyline Media,Action Cam,GoPro Hero 11,o,['Bronze'],Cancelled,60,8.83,529.8,2026-06-23 04:39:22.653406,2026-06-25 16:39:22.653406
+26,R0027,John Dela Cruz,Audio Gear,Blue Yeti,o,['Bronze'],Returned,29,12.33,357.57,2026-07-17 04:39:22.653406,2026-07-18 09:39:22.653406
+27,R0028,Pixel Productions,Accessory,Lens Filters,o,['Bronze'],Returned,71,7.22,512.62,2026-09-19 04:39:22.653406,2026-09-22 03:39:22.653406
+28,R0029,Visual Arts Org,Drone,DJI Osmo,o,['Bronze'],Returned,8,1.57,12.56,2026-09-29 04:39:22.653406,2026-09-29 12:39:22.653406
+29,R0030,TechHub Inc.,Action Cam,DJI Action 3,o,['Bronze'],Returned,8,11.34,90.72,2026-06-15 04:39:22.653406,2026-06-15 12:39:22.653406
+30,R0031,TechHub Inc.,Audio Gear,Blue Yeti,o,['Bronze'],Returned,5,14.01,70.05,2026-06-23 04:39:22.653406,2026-06-23 09:39:22.653406
+31,R0032,Cinema Lab,Audio Gear,Blue Yeti,o,['Silver'],Returned,28,13.15,368.2,2026-07-24 04:39:22.653406,2026-07-25 08:39:22.653406
+32,R0033,TechHub Inc.,Camera Gear,Sony A7 III,o,['Bronze'],Returned,12,5.97,71.64,2026-06-30 04:39:22.653406,2026-06-30 16:39:22.653406
+33,R0034,TechHub Inc.,Laptop,Asus ROG,o,['Silver'],Active,23,10.53,242.19,2026-06-19 04:39:22.653406,2026-06-20 03:39:22.653406
+34,R0035,EventCo,Camera Gear,Canon EOS R5,o,['Silver'],Overdue,44,10.11,444.84,2026-12-18 04:39:22.653406,2026-12-20 00:39:22.653406
+35,R0036,Media Group PH,Drone,Autel EVO II,o,['Gold'],Active,35,7.87,275.45,2026-08-22 04:39:22.653406,2026-08-23 15:39:22.653406
+36,R0037,Rudo Association,Drone,Autel EVO II,o,['Silver'],Overdue,47,11.13,523.11,2026-05-14 04:39:22.653406,2026-05-16 03:39:22.653406
+37,R0038,Skyline Media,Laptop,Asus ROG,o,['Bronze'],Returned,5,9.08,45.4,2026-10-02 04:39:22.653406,2026-10-02 09:39:22.653406
+38,R0039,Skyline Media,Camera Gear,Canon EOS R5,o,['Bronze'],Returned,27,8.56,231.12,2026-05-28 04:39:22.653406,2026-05-29 07:39:22.653406
+39,R0040,Rudo Association,Accessory,Lens Filters,o,['Bronze'],Returned,42,7.43,312.06,2026-11-08 04:39:22.653406,2026-11-09 22:39:22.653406
+40,R0041,John Dela Cruz,Drone,Autel EVO II,o,['Bronze'],Returned,63,13.59,856.17,2026-07-04 04:39:22.653406,2026-07-06 19:39:22.653406
+41,R0042,Visual Arts Org,Audio Gear,Rode NT-USB,o,['Bronze'],Returned,4,13.75,55.0,2026-10-11 04:39:22.653406,2026-10-11 08:39:22.653406
+42,R0043,Maria Santos,Laptop,Asus ROG,o,['Silver'],Returned,15,11.7,175.5,2026-06-18 04:39:22.653406,2026-06-18 19:39:22.653406
+43,R0044,Media Group PH,Camera Gear,Canon EOS R5,o,['Bronze'],Returned,13,2.54,33.02,2026-11-16 04:39:22.653406,2026-11-16 17:39:22.653406
+44,R0045,Visual Arts Org,Drone,DJI Mini 3,o,['Bronze'],Returned,28,14.05,393.4,2026-06-27 04:39:22.653406,2026-06-28 08:39:22.653406
+45,R0046,Pixel Productions,Accessory,Memory Cards,o,['Bronze'],Returned,62,10.05,623.1,2026-09-24 04:39:22.653406,2026-09-26 18:39:22.653406
+46,R0047,John Dela Cruz,Drone,DJI Mini 3,o,['Bronze'],Returned,28,12.35,345.8,2026-06-26 04:39:22.653406,2026-06-27 08:39:22.653406
+47,R0048,TechHub Inc.,Drone,DJI Mini 3,o,['Gold'],Returned,30,13.42,402.6,2026-09-18 04:39:22.653406,2026-09-19 10:39:22.653406
+48,R0049,EventCo,Camera Gear,Canon EOS R5,o,['Bronze'],Returned,62,2.99,185.38,2026-09-11 04:39:22.653406,2026-09-13 18:39:22.653406
+49,R0050,Maria Santos,Drone,DJI Mini 3,o,['Bronze'],Returned,27,7.27,196.29,2026-09-06 04:39:22.653406,2026-09-07 07:39:22.653406
+50,R0051,Visual Arts Org,Camera Gear,Canon EOS R5,o,['Bronze'],Returned,3,1.59,4.77,2026-11-29 04:39:22.653406,2026-11-29 07:39:22.653406
+51,R0052,Anna Lopez,Accessory,Lens Filters,o,['Gold'],Returned,27,7.14,192.78,2026-10-25 04:39:22.653406,2026-10-26 07:39:22.653406
+52,R0053,TechHub Inc.,Camera Gear,Nikon Z6,o,['Bronze'],Returned,51,5.14,262.14,2026-10-12 04:39:22.653406,2026-10-14 07:39:22.653406
+53,R0054,Visual Arts Org,Audio Gear,Sony WH-1000XM4,o,['Silver'],Cancelled,59,5.86,345.74,2026-08-17 04:39:22.653406,2026-08-19 15:39:22.653406
+54,R0055,Maria Santos,Audio Gear,Shure SM7B,o,['Gold'],Active,52,6.41,333.32,2026-11-15 04:39:22.653406,2026-11-17 08:39:22.653406
+55,R0056,Maria Santos,Drone,DJI Mini 3,o,['Gold'],Active,52,4.83,251.16,2026-06-21 04:39:22.653406,2026-06-23 08:39:22.653406
+56,R0057,Cinema Lab,Drone,DJI Mavic 3,o,['Silver'],Returned,2,11.12,22.24,2026-08-22 04:39:22.653406,2026-08-22 06:39:22.653406
+57,R0058,Rudo Association,Drone,DJI Mavic 3,o,['Gold'],Returned,56,2.0,112.0,2026-09-03 04:39:22.653406,2026-09-05 12:39:22.653406
+58,R0059,EventCo,Laptop,Lenovo ThinkPad,o,['Bronze'],Returned,2,8.29,16.58,2026-07-06 04:39:22.653406,2026-07-06 06:39:22.653406
+59,R0060,Pixel Productions,Laptop,Dell XPS 15,o,['Bronze'],Returned,1,4.73,4.73,2026-09-20 04:39:22.653406,2026-09-20 05:39:22.653406
+60,R0061,Anna Lopez,Action Cam,DJI Action 3,o,['Bronze'],Active,53,8.11,429.83,2026-10-20 04:39:22.653406,2026-10-22 09:39:22.653406
+61,R0062,Rudo Association,Camera Gear,Fujifilm X-T4,o,['Gold'],Returned,70,4.77,333.9,2026-07-20 04:39:22.653406,2026-07-23 02:39:22.653406
+62,R0063,EventCo,Laptop,Lenovo ThinkPad,o,['Silver'],Returned,55,11.78,647.9,2026-09-13 04:39:22.653406,2026-09-15 11:39:22.653406
+63,R0064,Skyline Media,Laptop,Asus ROG,o,['Bronze'],Returned,17,11.33,192.61,2026-06-06 04:39:22.653406,2026-06-06 21:39:22.653406
+64,R0065,Pixel Productions,Audio Gear,Sony WH-1000XM4,o,['Bronze'],Returned,69,10.04,692.76,2026-11-27 04:39:22.653406,2026-11-30 01:39:22.653406
+65,R0066,Anna Lopez,Laptop,Dell XPS 15,o,['Silver'],Returned,11,12.52,137.72,2026-10-04 04:39:22.653406,2026-10-04 15:39:22.653406
+66,R0067,Urban Vlogs,Accessory,External Hard Drive,o,['Bronze'],Returned,73,5.83,425.59,2026-07-22 04:39:22.653406,2026-07-25 05:39:22.653406
+67,R0068,John Dela Cruz,Accessory,Memory Cards,o,['Bronze'],Returned,3,9.48,28.44,2026-11-16 04:39:22.653406,2026-11-16 07:39:22.653406
+68,R0069,TechHub Inc.,Camera Gear,Canon EOS R5,o,['Bronze'],Active,36,1.72,61.92,2026-11-24 04:39:22.653406,2026-11-25 16:39:22.653406
+69,R0070,Skyline Media,Audio Gear,Sony WH-1000XM4,o,['Bronze'],Returned,19,6.21,117.99,2026-11-28 04:39:22.653406,2026-11-28 23:39:22.653406
+70,R0071,Visual Arts Org,Action Cam,GoPro Hero 11,o,['Silver'],Returned,52,14.2,738.4,2026-10-28 04:39:22.653406,2026-10-30 08:39:22.653406
+71,R0072,Media Group PH,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Silver'],Returned,39,14.15,551.85,2026-09-19 04:39:22.653406,2026-09-20 19:39:22.653406
+72,R0073,Urban Vlogs,Audio Gear,Sony WH-1000XM4,o,['Bronze'],Cancelled,11,6.1,67.1,2026-12-16 04:39:22.653406,2026-12-16 15:39:22.653406
+73,R0074,Cinema Lab,Audio Gear,Blue Yeti,o,['Bronze'],Returned,50,13.98,699.0,2026-12-21 04:39:22.653406,2026-12-23 06:39:22.653406
+74,R0075,Cinema Lab,Laptop,Dell XPS 15,o,['Bronze'],Returned,42,4.98,209.16,2026-10-04 04:39:22.653406,2026-10-05 22:39:22.653406
+75,R0076,Skyline Media,Audio Gear,Shure SM7B,o,['Bronze'],Returned,60,5.02,301.2,2026-09-19 04:39:22.653406,2026-09-21 16:39:22.653406
+76,R0077,Maria Santos,Accessory,Manfrotto Tripod,o,['Bronze'],Returned,48,14.53,697.44,2026-11-26 04:39:22.653406,2026-11-28 04:39:22.653406
+77,R0078,Anna Lopez,Drone,DJI Osmo,o,['Bronze'],Returned,37,13.42,496.54,2026-05-22 04:39:22.653406,2026-05-23 17:39:22.653406
+78,R0079,Anna Lopez,Drone,Autel EVO II,o,['Bronze'],Returned,19,11.3,214.7,2026-09-21 04:39:22.653406,2026-09-21 23:39:22.653406
+79,R0080,Urban Vlogs,Laptop,Lenovo ThinkPad,o,['Silver'],Returned,20,13.48,269.6,2026-09-10 04:39:22.653406,2026-09-11 00:39:22.653406
+80,R0081,Media Group PH,Accessory,Lens Filters,o,['Bronze'],Returned,33,10.17,335.61,2026-07-27 04:39:22.653406,2026-07-28 13:39:22.653406
+81,R0082,Skyline Media,Laptop,Asus ROG,o,['Platinum'],Overdue,72,12.1,871.2,2026-08-25 04:39:22.653406,2026-08-28 04:39:22.653406
+82,R0083,Visual Arts Org,Accessory,Manfrotto Tripod,o,['Bronze'],Returned,25,1.57,39.25,2026-09-18 04:39:22.653406,2026-09-19 05:39:22.653406
+83,R0084,Maria Santos,Action Cam,DJI Action 3,o,['Bronze'],Returned,66,10.84,715.44,2026-12-07 04:39:22.653406,2026-12-09 22:39:22.653406
+84,R0085,Bright Films,Drone,Autel EVO II,o,['Gold'],Returned,61,4.53,276.33,2026-10-21 04:39:22.653406,2026-10-23 17:39:22.653406
+85,R0086,Cinema Lab,Audio Gear,Rode NT-USB,o,['Bronze'],Returned,68,4.7,319.6,2026-06-03 04:39:22.653406,2026-06-06 00:39:22.653406
+86,R0087,EventCo,Laptop,Dell XPS 15,o,['Gold'],Returned,48,11.58,555.84,2026-09-18 04:39:22.653406,2026-09-20 04:39:22.653406
+87,R0088,Pixel Productions,Drone,DJI Osmo,o,['Silver'],Returned,8,12.96,103.68,2026-10-05 04:39:22.653406,2026-10-05 12:39:22.653406
+88,R0089,Media Group PH,Accessory,Lens Filters,o,['Bronze'],Returned,33,8.82,291.06,2026-11-16 04:39:22.653406,2026-11-17 13:39:22.653406
+89,R0090,John Dela Cruz,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Bronze'],Returned,22,4.79,105.38,2026-06-20 04:39:22.653406,2026-06-21 02:39:22.653406
+90,R0091,Anna Lopez,Laptop,Asus ROG,o,['Silver'],Returned,51,13.54,690.54,2026-06-09 04:39:22.653406,2026-06-11 07:39:22.653406
+91,R0092,Skyline Media,Drone,DJI Osmo,o,['Silver'],Active,27,12.23,330.21,2026-06-12 04:39:22.653406,2026-06-13 07:39:22.653406
+92,R0093,Bright Films,Accessory,Manfrotto Tripod,o,['Bronze'],Returned,28,10.53,294.84,2026-12-24 04:39:22.653406,2026-12-25 08:39:22.653406
+93,R0094,Cinema Lab,Camera Gear,Fujifilm X-T4,o,['Bronze'],Returned,69,4.61,318.09,2026-06-30 04:39:22.653406,2026-07-03 01:39:22.653406
+94,R0095,Anna Lopez,Audio Gear,Sony WH-1000XM4,o,['Bronze'],Cancelled,19,9.22,175.18,2026-11-21 04:39:22.653406,2026-11-21 23:39:22.653406
+95,R0096,Media Group PH,Accessory,External Hard Drive,o,['Silver'],Returned,49,2.09,102.41,2026-11-01 04:39:22.653406,2026-11-03 05:39:22.653406
+96,R0097,Visual Arts Org,Camera Gear,Nikon Z6,o,['Bronze'],Returned,30,14.38,431.4,2026-09-07 04:39:22.653406,2026-09-08 10:39:22.653406
+97,R0098,Bright Films,Action Cam,DJI Action 3,o,['Bronze'],Active,6,6.5,39.0,2026-06-19 04:39:22.653406,2026-06-19 10:39:22.653406
+98,R0099,Urban Vlogs,Drone,DJI Mini 3,o,['Bronze'],Returned,24,5.97,143.28,2026-06-28 04:39:22.653406,2026-06-29 04:39:22.653406
+99,R0100,Creative Studio,Laptop,MacBook Pro 16,o,['Bronze'],Returned,53,9.23,489.19,2026-11-17 04:39:22.653406,2026-11-19 09:39:22.653406
+100,R0101,Skyline Media,Accessory,Lens Filters,o,['Bronze'],Returned,63,5.63,354.69,2026-10-20 04:39:22.653406,2026-10-22 19:39:22.653406
+101,R0102,Anna Lopez,Laptop,Dell XPS 15,o,['Bronze'],Returned,33,5.78,190.74,2026-09-18 04:39:22.653406,2026-09-19 13:39:22.653406
+102,R0103,Anna Lopez,Accessory,Memory Cards,o,['Bronze'],Returned,18,9.02,162.36,2026-12-22 04:39:22.653406,2026-12-22 22:39:22.653406
+103,R0104,John Dela Cruz,Laptop,Dell XPS 15,o,['Bronze'],Returned,54,10.9,588.6,2026-08-25 04:39:22.653406,2026-08-27 10:39:22.653406
+104,R0105,TechHub Inc.,Action Cam,GoPro Hero 11,o,['Bronze'],Returned,46,2.81,129.26,2026-06-14 04:39:22.653406,2026-06-16 02:39:22.653406
+105,R0106,John Dela Cruz,Accessory,Memory Cards,o,['Bronze'],Returned,47,14.87,698.89,2026-11-23 04:39:22.653406,2026-11-25 03:39:22.653406
+106,R0107,Carlo Reyes,Camera Gear,Sony A7 III,o,['Silver'],Returned,27,5.49,148.23,2026-12-17 04:39:22.653406,2026-12-18 07:39:22.653406
+107,R0108,John Dela Cruz,Drone,Autel EVO II,o,['Bronze'],Returned,17,12.96,220.32,2026-09-27 04:39:22.653406,2026-09-27 21:39:22.653406
+108,R0109,Rudo Association,Laptop,Dell XPS 15,o,['Bronze'],Returned,43,11.07,476.01,2026-06-21 04:39:22.653406,2026-06-22 23:39:22.653406
+109,R0110,Pixel Productions,Audio Gear,Shure SM7B,o,['Bronze'],Returned,42,12.43,522.06,2026-08-20 04:39:22.653406,2026-08-21 22:39:22.653406
+110,R0111,TechHub Inc.,Laptop,MacBook Pro 16,o,['Bronze'],Returned,50,13.21,660.5,2026-05-26 04:39:22.653406,2026-05-28 06:39:22.653406
+111,R0112,Urban Vlogs,Accessory,Lens Filters,o,['Bronze'],Overdue,60,8.4,504.0,2026-07-09 04:39:22.653406,2026-07-11 16:39:22.653406
+112,R0113,Carlo Reyes,Accessory,External Hard Drive,o,['Bronze'],Cancelled,36,12.28,442.08,2026-07-17 04:39:22.653406,2026-07-18 16:39:22.653406
+113,R0114,Carlo Reyes,Drone,DJI Mavic 3,o,['Bronze'],Returned,8,10.98,87.84,2026-10-04 04:39:22.653406,2026-10-04 12:39:22.653406
+114,R0115,Anna Lopez,Drone,DJI Osmo,o,['Bronze'],Returned,14,13.52,189.28,2026-12-14 04:39:22.653406,2026-12-14 18:39:22.653406
+115,R0116,Skyline Media,Laptop,Lenovo ThinkPad,o,['Gold'],Returned,15,6.57,98.55,2026-07-18 04:39:22.653406,2026-07-18 19:39:22.653406
+116,R0117,EventCo,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Bronze'],Returned,32,9.31,297.92,2026-08-07 04:39:22.653406,2026-08-08 12:39:22.653406
+117,R0118,Cinema Lab,Drone,DJI Mini 3,o,['Silver'],Returned,51,7.79,397.29,2026-07-15 04:39:22.653406,2026-07-17 07:39:22.653406
+118,R0119,Media Group PH,Accessory,Memory Cards,o,['Silver'],Returned,62,5.37,332.94,2026-07-10 04:39:22.653406,2026-07-12 18:39:22.653406
+119,R0120,Media Group PH,Laptop,Asus ROG,o,['Bronze'],Returned,58,1.91,110.78,2026-11-09 04:39:22.653406,2026-11-11 14:39:22.653406
+120,R0121,Rudo Association,Laptop,Lenovo ThinkPad,o,['Silver'],Cancelled,42,12.61,529.62,2026-07-06 04:39:22.653406,2026-07-07 22:39:22.653406
+121,R0122,Urban Vlogs,Accessory,Manfrotto Tripod,o,['Silver'],Returned,60,5.91,354.6,2026-05-21 04:39:22.653406,2026-05-23 16:39:22.653406
+122,R0123,Visual Arts Org,Audio Gear,Blue Yeti,o,['Bronze'],Cancelled,53,5.17,274.01,2026-08-29 04:39:22.653406,2026-08-31 09:39:22.653406
+123,R0124,Media Group PH,Audio Gear,Shure SM7B,o,['Silver'],Returned,5,7.67,38.35,2026-05-19 04:39:22.653406,2026-05-19 09:39:22.653406
+124,R0125,Anna Lopez,Drone,DJI Mini 3,o,['Bronze'],Returned,47,10.94,514.18,2026-10-28 04:39:22.653406,2026-10-30 03:39:22.653406
+125,R0126,Media Group PH,Accessory,Manfrotto Tripod,o,['Bronze'],Returned,52,3.29,171.08,2026-09-04 04:39:22.653406,2026-09-06 08:39:22.653406
+126,R0127,EventCo,Audio Gear,Shure SM7B,o,['Bronze'],Returned,30,2.05,61.5,2026-09-10 04:39:22.653406,2026-09-11 10:39:22.653406
+127,R0128,EventCo,Accessory,External Hard Drive,o,['Bronze'],Returned,63,7.35,463.05,2026-07-10 04:39:22.653406,2026-07-12 19:39:22.653406
+128,R0129,Visual Arts Org,Laptop,Asus ROG,o,['Bronze'],Returned,55,4.89,268.95,2026-12-17 04:39:22.653406,2026-12-19 11:39:22.653406
+129,R0130,Carlo Reyes,Drone,DJI Mavic 3,o,['Bronze'],Returned,62,12.79,792.98,2026-09-27 04:39:22.653406,2026-09-29 18:39:22.653406
+130,R0131,John Dela Cruz,Camera Gear,Fujifilm X-T4,o,['Bronze'],Overdue,12,7.02,84.24,2026-07-10 04:39:22.653406,2026-07-10 16:39:22.653406
+131,R0132,Anna Lopez,Action Cam,DJI Action 3,o,['Bronze'],Returned,1,7.47,7.47,2026-08-17 04:39:22.653406,2026-08-17 05:39:22.653406
+132,R0133,Visual Arts Org,Audio Gear,Sony WH-1000XM4,o,['Silver'],Returned,48,3.97,190.56,2026-09-07 04:39:22.653406,2026-09-09 04:39:22.653406
+133,R0134,Visual Arts Org,Audio Gear,Rode NT-USB,o,['Bronze'],Returned,1,14.39,14.39,2026-12-30 04:39:22.653406,2026-12-30 05:39:22.653406
+134,R0135,Cinema Lab,Accessory,External Hard Drive,o,['Bronze'],Returned,64,8.98,574.72,2026-06-04 04:39:22.653406,2026-06-06 20:39:22.653406
+135,R0136,Media Group PH,Accessory,External Hard Drive,o,['Bronze'],Cancelled,67,4.84,324.28,2026-10-04 04:39:22.653406,2026-10-06 23:39:22.653406
+136,R0137,Cinema Lab,Audio Gear,Sony WH-1000XM4,o,['Bronze'],Returned,51,11.73,598.23,2026-11-14 04:39:22.653406,2026-11-16 07:39:22.653406
+137,R0138,EventCo,Audio Gear,Blue Yeti,o,['Bronze'],Cancelled,29,3.07,89.03,2026-07-21 04:39:22.653406,2026-07-22 09:39:22.653406
+138,R0139,Cinema Lab,Accessory,Memory Cards,o,['Gold'],Returned,47,2.05,96.35,2026-11-19 04:39:22.653406,2026-11-21 03:39:22.653406
+139,R0140,Anna Lopez,Camera Gear,Sony A7 III,o,['Platinum'],Returned,69,7.9,545.1,2026-12-17 04:39:22.653406,2026-12-20 01:39:22.653406
+140,R0141,EventCo,Laptop,Asus ROG,o,['Gold'],Active,48,12.39,594.72,2026-08-21 04:39:22.653406,2026-08-23 04:39:22.653406
+141,R0142,EventCo,Audio Gear,Rode NT-USB,o,['Bronze'],Returned,33,7.77,256.41,2026-08-22 04:39:22.653406,2026-08-23 13:39:22.653406
+142,R0143,Visual Arts Org,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Bronze'],Returned,23,2.15,49.45,2026-07-21 04:39:22.653406,2026-07-22 03:39:22.653406
+143,R0144,Media Group PH,Camera Gear,Canon EOS R5,o,['Bronze'],Overdue,34,5.02,170.68,2026-09-28 04:39:22.653406,2026-09-29 14:39:22.653406
+144,R0145,Bright Films,Camera Gear,Nikon Z6,o,['Bronze'],Returned,19,8.29,157.51,2026-05-14 04:39:22.653406,2026-05-14 23:39:22.653406
+145,R0146,Maria Santos,Accessory,Lens Filters,o,['Bronze'],Returned,69,10.73,740.37,2026-05-29 04:39:22.653406,2026-06-01 01:39:22.653406
+146,R0147,Media Group PH,Action Cam,GoPro Hero 11,o,['Bronze'],Returned,24,14.24,341.76,2026-05-15 04:39:22.653406,2026-05-16 04:39:22.653406
+147,R0148,Visual Arts Org,Laptop,MacBook Pro 16,o,['Bronze'],Returned,32,14.19,454.08,2026-10-12 04:39:22.653406,2026-10-13 12:39:22.653406
+148,R0149,Pixel Productions,Audio Gear,Rode NT-USB,o,['Bronze'],Returned,12,6.74,80.88,2026-09-14 04:39:22.653406,2026-09-14 16:39:22.653406
+149,R0150,Anna Lopez,Laptop,Dell XPS 15,o,['Bronze'],Returned,33,7.69,253.77,2026-11-08 04:39:22.653406,2026-11-09 13:39:22.653406
+150,R0151,Skyline Media,Accessory,Memory Cards,o,['Bronze'],Cancelled,43,14.21,611.03,2026-07-19 04:39:22.653406,2026-07-20 23:39:22.653406
+151,R0152,Pixel Productions,Laptop,MacBook Pro 16,o,['Silver'],Returned,65,14.48,941.2,2026-07-26 04:39:22.653406,2026-07-28 21:39:22.653406
+152,R0153,Pixel Productions,Laptop,Dell XPS 15,o,['Bronze'],Returned,43,4.14,178.02,2026-10-01 04:39:22.653406,2026-10-02 23:39:22.653406
+153,R0154,Urban Vlogs,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Bronze'],Overdue,12,2.86,34.32,2026-09-20 04:39:22.653406,2026-09-20 16:39:22.653406
+154,R0155,Rudo Association,Laptop,Asus ROG,o,['Bronze'],Returned,35,6.04,211.4,2026-08-11 04:39:22.653406,2026-08-12 15:39:22.653406
+155,R0156,Maria Santos,Action Cam,DJI Action 3,o,['Gold'],Returned,8,6.7,53.6,2026-12-01 04:39:22.653406,2026-12-01 12:39:22.653406
+156,R0157,Cinema Lab,Laptop,Lenovo ThinkPad,o,['Gold'],Overdue,34,5.02,170.68,2026-09-25 04:39:22.653406,2026-09-26 14:39:22.653406
+157,R0158,Urban Vlogs,Laptop,Lenovo ThinkPad,o,['Bronze'],Cancelled,68,10.85,737.8,2026-09-04 04:39:22.653406,2026-09-07 00:39:22.653406
+158,R0159,Cinema Lab,Drone,Autel EVO II,o,['Bronze'],Returned,29,2.03,58.87,2026-12-16 04:39:22.653406,2026-12-17 09:39:22.653406
+159,R0160,Media Group PH,Accessory,Manfrotto Tripod,o,['Silver'],Returned,21,14.56,305.76,2026-10-24 04:39:22.653406,2026-10-25 01:39:22.653406
+160,R0161,EventCo,Laptop,MacBook Pro 16,o,['Gold'],Returned,10,7.22,72.2,2026-10-12 04:39:22.653406,2026-10-12 14:39:22.653406
+161,R0162,Visual Arts Org,Accessory,Memory Cards,o,['Bronze'],Returned,64,9.27,593.28,2026-08-20 04:39:22.653406,2026-08-22 20:39:22.653406
+162,R0163,EventCo,Action Cam,DJI Action 3,o,['Gold'],Returned,36,6.52,234.72,2026-12-30 04:39:22.653406,2026-12-31 16:39:22.653406
+163,R0164,John Dela Cruz,Laptop,Asus ROG,o,['Bronze'],Active,24,13.21,317.04,2026-12-23 04:39:22.653406,2026-12-24 04:39:22.653406
+164,R0165,EventCo,Audio Gear,Rode NT-USB,o,['Bronze'],Returned,37,4.72,174.64,2026-11-12 04:39:22.653406,2026-11-13 17:39:22.653406
+165,R0166,Cinema Lab,Audio Gear,Shure SM7B,o,['Gold'],Returned,13,11.49,149.37,2026-08-20 04:39:22.653406,2026-08-20 17:39:22.653406
+166,R0167,TechHub Inc.,Camera Gear,Nikon Z6,o,['Silver'],Cancelled,30,13.68,410.4,2026-07-14 04:39:22.653406,2026-07-15 10:39:22.653406
+167,R0168,Creative Studio,Camera Gear,Nikon Z6,o,['Bronze'],Returned,13,13.59,176.67,2026-11-06 04:39:22.653406,2026-11-06 17:39:22.653406
+168,R0169,John Dela Cruz,Camera Gear,Fujifilm X-T4,o,['Bronze'],Cancelled,12,14.44,173.28,2026-10-07 04:39:22.653406,2026-10-07 16:39:22.653406
+169,R0170,Maria Santos,Laptop,Dell XPS 15,o,['Bronze'],Active,9,5.81,52.29,2026-12-05 04:39:22.653406,2026-12-05 13:39:22.653406
+170,R0171,Cinema Lab,Accessory,Lens Filters,o,['Silver'],Returned,52,9.24,480.48,2026-09-01 04:39:22.653406,2026-09-03 08:39:22.653406
+171,R0172,Carlo Reyes,Accessory,Manfrotto Tripod,o,['Silver'],Returned,16,7.55,120.8,2026-08-20 04:39:22.653406,2026-08-20 20:39:22.653406
+172,R0173,Maria Santos,Camera Gear,Canon EOS R5,o,['Bronze'],Returned,12,5.94,71.28,2026-09-13 04:39:22.653406,2026-09-13 16:39:22.653406
+173,R0174,Maria Santos,Laptop,MacBook Pro 16,o,['Bronze'],Returned,53,12.19,646.07,2026-07-09 04:39:22.653406,2026-07-11 09:39:22.653406
+174,R0175,Media Group PH,Camera Gear,Canon EOS R5,o,['Bronze'],Returned,39,2.73,106.47,2026-06-24 04:39:22.653406,2026-06-25 19:39:22.653406
+175,R0176,Pixel Productions,Accessory,Lens Filters,o,['Bronze'],Returned,58,2.28,132.24,2026-12-22 04:39:22.653406,2026-12-24 14:39:22.653406
+176,R0177,Media Group PH,Camera Gear,Canon EOS R5,o,['Bronze'],Returned,5,11.45,57.25,2026-12-20 04:39:22.653406,2026-12-20 09:39:22.653406
+177,R0178,Visual Arts Org,Audio Gear,Shure SM7B,o,['Bronze'],Returned,18,14.58,262.44,2026-05-22 04:39:22.653406,2026-05-22 22:39:22.653406
+178,R0179,Anna Lopez,Laptop,Lenovo ThinkPad,o,['Bronze'],Returned,58,9.85,571.3,2026-12-29 04:39:22.653406,2026-12-31 14:39:22.653406
+179,R0180,Cinema Lab,Action Cam,GoPro Hero 11,o,['Bronze'],Returned,7,7.25,50.75,2026-10-28 04:39:22.653406,2026-10-28 11:39:22.653406
+180,R0181,Anna Lopez,Laptop,Asus ROG,o,['Bronze'],Returned,42,6.85,287.7,2026-06-09 04:39:22.653406,2026-06-10 22:39:22.653406
+181,R0182,Maria Santos,Laptop,Lenovo ThinkPad,o,['Bronze'],Returned,66,2.6,171.6,2026-10-25 04:39:22.653406,2026-10-27 22:39:22.653406
+182,R0183,Skyline Media,Audio Gear,Shure SM7B,o,['Bronze'],Returned,38,14.82,563.16,2026-08-30 04:39:22.653406,2026-08-31 18:39:22.653406
+183,R0184,EventCo,Accessory,Memory Cards,o,['Bronze'],Returned,65,13.38,869.7,2026-10-05 04:39:22.653406,2026-10-07 21:39:22.653406
+184,R0185,Carlo Reyes,Audio Gear,Shure SM7B,o,['Bronze'],Returned,71,14.81,1051.51,2026-09-22 04:39:22.653406,2026-09-25 03:39:22.653406
+185,R0186,TechHub Inc.,Drone,Autel EVO II,o,['Bronze'],Active,36,6.58,236.88,2026-10-19 04:39:22.653406,2026-10-20 16:39:22.653406
+186,R0187,Urban Vlogs,Laptop,Dell XPS 15,o,['Silver'],Cancelled,19,11.99,227.81,2026-11-11 04:39:22.653406,2026-11-11 23:39:22.653406
+187,R0188,Pixel Productions,Accessory,Manfrotto Tripod,o,['Silver'],Returned,39,7.23,281.97,2026-08-11 04:39:22.653406,2026-08-12 19:39:22.653406
+188,R0189,Bright Films,Laptop,Lenovo ThinkPad,o,['Bronze'],Active,19,3.0,57.0,2026-11-24 04:39:22.653406,2026-11-24 23:39:22.653406
+189,R0190,Maria Santos,Audio Gear,Shure SM7B,o,['Bronze'],Returned,45,1.65,74.25,2026-12-19 04:39:22.653406,2026-12-21 01:39:22.653406
+190,R0191,Bright Films,Audio Gear,Blue Yeti,o,['Bronze'],Returned,58,11.5,667.0,2026-11-29 04:39:22.653406,2026-12-01 14:39:22.653406
+191,R0192,Visual Arts Org,Accessory,Manfrotto Tripod,o,['Bronze'],Returned,61,12.61,769.21,2026-10-27 04:39:22.653406,2026-10-29 17:39:22.653406
+192,R0193,Carlo Reyes,Action Cam,GoPro Hero 11,o,['Bronze'],Returned,1,10.69,10.69,2026-08-13 04:39:22.653406,2026-08-13 05:39:22.653406
+193,R0194,Urban Vlogs,Laptop,Dell XPS 15,o,['Bronze'],Returned,62,6.9,427.8,2026-09-03 04:39:22.653406,2026-09-05 18:39:22.653406
+194,R0195,Media Group PH,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Platinum'],Returned,25,13.23,330.75,2026-10-26 04:39:22.653406,2026-10-27 05:39:22.653406
+195,R0196,TechHub Inc.,Camera Gear,Canon EOS R5,o,['Silver'],Returned,6,12.33,73.98,2026-11-02 04:39:22.653406,2026-11-02 10:39:22.653406
+196,R0197,John Dela Cruz,Laptop,Lenovo ThinkPad,o,['Bronze'],Returned,32,9.01,288.32,2026-06-29 04:39:22.653406,2026-06-30 12:39:22.653406
+197,R0198,Creative Studio,Audio Gear,Sony WH-1000XM4,o,['Silver'],Returned,21,2.09,43.89,2026-12-12 04:39:22.653406,2026-12-13 01:39:22.653406
+198,R0199,Media Group PH,Audio Gear,Shure SM7B,o,['Bronze'],Returned,36,8.98,323.28,2026-06-02 04:39:22.653406,2026-06-03 16:39:22.653406
+199,R0200,Anna Lopez,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Platinum'],Returned,57,8.56,487.92,2026-07-01 04:39:22.653406,2026-07-03 13:39:22.653406
+200,R0201,Cinema Lab,Drone,Autel EVO II,o,['Bronze'],Returned,14,5.48,76.72,2026-05-14 04:39:22.653406,2026-05-14 18:39:22.653406
+201,R0202,Creative Studio,Audio Gear,Blue Yeti,o,['Silver'],Active,54,9.39,507.06,2026-10-04 04:39:22.653406,2026-10-06 10:39:22.653406
+202,R0203,Urban Vlogs,Drone,DJI Mini 3,o,['Bronze'],Returned,57,13.86,790.02,2026-07-26 04:39:22.653406,2026-07-28 13:39:22.653406
+203,R0204,Visual Arts Org,Accessory,Lens Filters,o,['Silver'],Returned,16,13.52,216.32,2026-12-03 04:39:22.653406,2026-12-03 20:39:22.653406
+204,R0205,John Dela Cruz,Drone,DJI Mavic 3,o,['Bronze'],Returned,24,9.87,236.88,2026-05-21 04:39:22.653406,2026-05-22 04:39:22.653406
+205,R0206,Maria Santos,Action Cam,GoPro Hero 11,o,['Silver'],Returned,36,7.76,279.36,2026-11-15 04:39:22.653406,2026-11-16 16:39:22.653406
+206,R0207,Cinema Lab,Audio Gear,Rode NT-USB,o,['Bronze'],Returned,60,9.38,562.8,2026-12-19 04:39:22.653406,2026-12-21 16:39:22.653406
+207,R0208,Urban Vlogs,Action Cam,DJI Action 3,o,['Bronze'],Returned,41,5.01,205.41,2026-10-15 04:39:22.653406,2026-10-16 21:39:22.653406
+208,R0209,Media Group PH,Laptop,Asus ROG,o,['Bronze'],Returned,63,8.74,550.62,2026-10-21 04:39:22.653406,2026-10-23 19:39:22.653406
+209,R0210,Pixel Productions,Action Cam,GoPro Hero 11,o,['Platinum'],Returned,29,3.3,95.7,2026-06-17 04:39:22.653406,2026-06-18 09:39:22.653406
+210,R0211,Media Group PH,Action Cam,GoPro Hero 11,o,['Bronze'],Returned,6,14.32,85.92,2026-11-26 04:39:22.653406,2026-11-26 10:39:22.653406
+211,R0212,John Dela Cruz,Camera Gear,Fujifilm X-T4,o,['Bronze'],Returned,47,13.91,653.77,2026-05-23 04:39:22.653406,2026-05-25 03:39:22.653406
+212,R0213,Media Group PH,Drone,Autel EVO II,o,['Bronze'],Returned,56,13.33,746.48,2026-08-30 04:39:22.653406,2026-09-01 12:39:22.653406
+213,R0214,EventCo,Audio Gear,Rode NT-USB,o,['Bronze'],Returned,5,1.86,9.3,2026-06-15 04:39:22.653406,2026-06-15 09:39:22.653406
+214,R0215,Carlo Reyes,Action Cam,DJI Action 3,o,['Bronze'],Active,65,7.98,518.7,2026-11-06 04:39:22.653406,2026-11-08 21:39:22.653406
+215,R0216,Visual Arts Org,Accessory,Lens Filters,o,['Silver'],Cancelled,11,9.52,104.72,2026-07-15 04:39:22.653406,2026-07-15 15:39:22.653406
+216,R0217,Pixel Productions,Audio Gear,Sony WH-1000XM4,o,['Bronze'],Returned,59,12.87,759.33,2026-12-04 04:39:22.653406,2026-12-06 15:39:22.653406
+217,R0218,EventCo,Laptop,Dell XPS 15,o,['Bronze'],Returned,33,7.83,258.39,2026-08-20 04:39:22.653406,2026-08-21 13:39:22.653406
+218,R0219,TechHub Inc.,Laptop,Dell XPS 15,o,['Platinum'],Returned,1,1.68,1.68,2026-07-07 04:39:22.653406,2026-07-07 05:39:22.653406
+219,R0220,Carlo Reyes,Drone,DJI Osmo,o,['Silver'],Returned,6,10.84,65.04,2026-11-26 04:39:22.653406,2026-11-26 10:39:22.653406
+220,R0221,EventCo,Accessory,Manfrotto Tripod,o,['Bronze'],Returned,5,14.95,74.75,2026-11-10 04:39:22.653406,2026-11-10 09:39:22.653406
+221,R0222,Cinema Lab,Drone,DJI Mavic 3,o,['Bronze'],Returned,23,11.88,273.24,2026-10-25 04:39:22.653406,2026-10-26 03:39:22.653406
+222,R0223,Media Group PH,Action Cam,GoPro Hero 11,o,['Bronze'],Returned,17,4.75,80.75,2026-11-30 04:39:22.653406,2026-11-30 21:39:22.653406
+223,R0224,Bright Films,Audio Gear,Sony WH-1000XM4,o,['Silver'],Returned,1,14.38,14.38,2026-12-04 04:39:22.653406,2026-12-04 05:39:22.653406
+224,R0225,Maria Santos,Accessory,External Hard Drive,o,['Bronze'],Returned,4,4.59,18.36,2026-09-03 04:39:22.653406,2026-09-03 08:39:22.653406
+225,R0226,Cinema Lab,Action Cam,DJI Action 3,o,['Silver'],Overdue,32,2.13,68.16,2026-08-16 04:39:22.653406,2026-08-17 12:39:22.653406
+226,R0227,Carlo Reyes,Accessory,Manfrotto Tripod,o,['Gold'],Returned,72,1.8,129.6,2026-10-22 04:39:22.653406,2026-10-25 04:39:22.653406
+227,R0228,John Dela Cruz,Drone,Autel EVO II,o,['Gold'],Active,54,11.93,644.22,2026-09-13 04:39:22.653406,2026-09-15 10:39:22.653406
+228,R0229,Anna Lopez,Audio Gear,Shure SM7B,o,['Bronze'],Returned,50,13.0,650.0,2026-07-06 04:39:22.653406,2026-07-08 06:39:22.653406
+229,R0230,Bright Films,Drone,DJI Osmo,o,['Bronze'],Returned,5,2.69,13.45,2026-07-09 04:39:22.653406,2026-07-09 09:39:22.653406
+230,R0231,Skyline Media,Laptop,Asus ROG,o,['Bronze'],Returned,17,3.31,56.27,2026-06-29 04:39:22.653406,2026-06-29 21:39:22.653406
+231,R0232,Carlo Reyes,Camera Gear,Canon EOS R5,o,['Silver'],Returned,23,11.69,268.87,2026-08-06 04:39:22.653406,2026-08-07 03:39:22.653406
+232,R0233,John Dela Cruz,Accessory,External Hard Drive,o,['Bronze'],Returned,14,11.01,154.14,2026-11-08 04:39:22.653406,2026-11-08 18:39:22.653406
+233,R0234,John Dela Cruz,Audio Gear,Blue Yeti,o,['Bronze'],Returned,38,9.83,373.54,2026-12-25 04:39:22.653406,2026-12-26 18:39:22.653406
+234,R0235,Skyline Media,Accessory,Lens Filters,o,['Bronze'],Returned,38,9.71,368.98,2026-08-03 04:39:22.653406,2026-08-04 18:39:22.653406
+235,R0236,Maria Santos,Drone,Autel EVO II,o,['Bronze'],Cancelled,30,8.99,269.7,2026-11-08 04:39:22.653406,2026-11-09 10:39:22.653406
+236,R0237,Anna Lopez,Accessory,Manfrotto Tripod,o,['Platinum'],Returned,63,11.31,712.53,2026-10-26 04:39:22.653406,2026-10-28 19:39:22.653406
+237,R0238,Bright Films,Laptop,MacBook Pro 16,o,['Bronze'],Returned,30,9.9,297.0,2026-07-03 04:39:22.653406,2026-07-04 10:39:22.653406
+238,R0239,Maria Santos,Camera Gear,Nikon Z6,o,['Silver'],Returned,5,12.25,61.25,2026-09-28 04:39:22.653406,2026-09-28 09:39:22.653406
+239,R0240,Skyline Media,Drone,Autel EVO II,o,['Bronze'],Active,56,12.87,720.72,2026-05-30 04:39:22.653406,2026-06-01 12:39:22.653406
+240,R0241,Carlo Reyes,Audio Gear,Shure SM7B,o,['Gold'],Returned,69,14.73,1016.37,2026-07-05 04:39:22.653406,2026-07-08 01:39:22.653406
+241,R0242,Creative Studio,Laptop,Lenovo ThinkPad,o,['Bronze'],Returned,66,5.94,392.04,2026-06-25 04:39:22.653406,2026-06-27 22:39:22.653406
+242,R0243,Carlo Reyes,Action Cam,GoPro Hero 11,o,['Bronze'],Active,23,3.23,74.29,2026-08-16 04:39:22.653406,2026-08-17 03:39:22.653406
+243,R0244,Anna Lopez,Camera Gear,Nikon Z6,o,['Bronze'],Active,16,10.15,162.4,2026-08-25 04:39:22.653406,2026-08-25 20:39:22.653406
+244,R0245,Skyline Media,Drone,Autel EVO II,o,['Bronze'],Overdue,4,6.17,24.68,2026-11-24 04:39:22.653406,2026-11-24 08:39:22.653406
+245,R0246,John Dela Cruz,Camera Gear,Fujifilm X-T4,o,['Bronze'],Cancelled,67,8.46,566.82,2026-10-20 04:39:22.653406,2026-10-22 23:39:22.653406
+246,R0247,John Dela Cruz,Laptop,Lenovo ThinkPad,o,['Bronze'],Returned,50,9.63,481.5,2026-07-03 04:39:22.653406,2026-07-05 06:39:22.653406
+247,R0248,Maria Santos,Accessory,External Hard Drive,o,['Silver'],Returned,19,12.59,239.21,2026-12-09 04:39:22.653406,2026-12-09 23:39:22.653406
+248,R0249,Carlo Reyes,Laptop,Asus ROG,o,['Bronze'],Returned,42,3.89,163.38,2026-10-09 04:39:22.653406,2026-10-10 22:39:22.653406
+249,R0250,Rudo Association,Accessory,Lens Filters,o,['Bronze'],Returned,70,3.13,219.1,2026-05-25 04:39:22.653406,2026-05-28 02:39:22.653406
+250,R0251,TechHub Inc.,Drone,DJI Osmo,o,['Bronze'],Returned,46,6.42,295.32,2026-07-30 04:39:22.653406,2026-08-01 02:39:22.653406
+251,R0252,EventCo,Accessory,Lens Filters,o,['Silver'],Returned,45,5.84,262.8,2026-06-08 04:39:22.653406,2026-06-10 01:39:22.653406
+252,R0253,Creative Studio,Accessory,Lens Filters,o,['Bronze'],Returned,47,9.98,469.06,2026-07-08 04:39:22.653406,2026-07-10 03:39:22.653406
+253,R0254,Skyline Media,Camera Gear,Canon EOS R5,o,['Gold'],Returned,63,6.59,415.17,2026-08-02 04:39:22.653406,2026-08-04 19:39:22.653406
+254,R0255,Urban Vlogs,Camera Gear,Nikon Z6,o,['Bronze'],Returned,26,13.22,343.72,2026-05-21 04:39:22.653406,2026-05-22 06:39:22.653406
+255,R0256,TechHub Inc.,Action Cam,DJI Action 3,o,['Bronze'],Active,52,4.33,225.16,2026-09-17 04:39:22.653406,2026-09-19 08:39:22.653406
+256,R0257,John Dela Cruz,Action Cam,DJI Action 3,o,['Bronze'],Returned,56,8.04,450.24,2026-12-17 04:39:22.653406,2026-12-19 12:39:22.653406
+257,R0258,Cinema Lab,Laptop,Lenovo ThinkPad,o,['Bronze'],Returned,28,6.48,181.44,2026-12-15 04:39:22.653406,2026-12-16 08:39:22.653406
+258,R0259,Urban Vlogs,Camera Gear,Sony A7 III,o,['Bronze'],Returned,2,11.59,23.18,2026-05-27 04:39:22.653406,2026-05-27 06:39:22.653406
+259,R0260,Media Group PH,Accessory,Memory Cards,o,['Bronze'],Active,59,4.91,289.69,2026-05-20 04:39:22.653406,2026-05-22 15:39:22.653406
+260,R0261,Creative Studio,Audio Gear,Blue Yeti,o,['Bronze'],Active,3,13.59,40.77,2026-08-28 04:39:22.653406,2026-08-28 07:39:22.653406
+261,R0262,Media Group PH,Laptop,MacBook Pro 16,o,['Gold'],Returned,18,7.54,135.72,2026-12-26 04:39:22.653406,2026-12-26 22:39:22.653406
+262,R0263,Urban Vlogs,Accessory,Lens Filters,o,['Gold'],Returned,15,2.92,43.8,2026-09-09 04:39:22.653406,2026-09-09 19:39:22.653406
+263,R0264,Carlo Reyes,Camera Gear,Sony A7 III,o,['Silver'],Returned,28,1.77,49.56,2026-11-14 04:39:22.653406,2026-11-15 08:39:22.653406
+264,R0265,Cinema Lab,Laptop,Lenovo ThinkPad,o,['Platinum'],Returned,17,4.35,73.95,2026-12-17 04:39:22.653406,2026-12-17 21:39:22.653406
+265,R0266,EventCo,Laptop,Dell XPS 15,o,['Bronze'],Returned,44,4.65,204.6,2026-05-26 04:39:22.653406,2026-05-28 00:39:22.653406
+266,R0267,Maria Santos,Drone,DJI Mavic 3,o,['Gold'],Returned,25,10.67,266.75,2026-07-19 04:39:22.653406,2026-07-20 05:39:22.653406
+267,R0268,EventCo,Camera Gear,Canon EOS R5,o,['Bronze'],Returned,18,2.67,48.06,2026-09-01 04:39:22.653406,2026-09-01 22:39:22.653406
+268,R0269,Media Group PH,Action Cam,GoPro Hero 11,o,['Silver'],Returned,34,9.03,307.02,2026-10-28 04:39:22.653406,2026-10-29 14:39:22.653406
+269,R0270,Carlo Reyes,Action Cam,DJI Action 3,o,['Bronze'],Returned,42,5.33,223.86,2026-05-19 04:39:22.653406,2026-05-20 22:39:22.653406
+270,R0271,Media Group PH,Audio Gear,Blue Yeti,o,['Bronze'],Returned,52,10.22,531.44,2026-12-25 04:39:22.653406,2026-12-27 08:39:22.653406
+271,R0272,Skyline Media,Action Cam,DJI Action 3,o,['Bronze'],Returned,59,6.31,372.29,2026-08-30 04:39:22.653406,2026-09-01 15:39:22.653406
+272,R0273,Bright Films,Accessory,Manfrotto Tripod,o,['Bronze'],Returned,70,9.68,677.6,2026-06-15 04:39:22.653406,2026-06-18 02:39:22.653406
+273,R0274,Rudo Association,Drone,DJI Osmo,o,['Bronze'],Active,53,2.87,152.11,2026-11-27 04:39:22.653406,2026-11-29 09:39:22.653406
+274,R0275,Visual Arts Org,Drone,DJI Mini 3,o,['Bronze'],Returned,70,4.82,337.4,2026-05-17 04:39:22.653406,2026-05-20 02:39:22.653406
+275,R0276,Media Group PH,Accessory,External Hard Drive,o,['Gold'],Returned,62,5.35,331.7,2026-08-16 04:39:22.653406,2026-08-18 18:39:22.653406
+276,R0277,TechHub Inc.,Accessory,External Hard Drive,o,['Bronze'],Returned,24,13.61,326.64,2026-09-21 04:39:22.653406,2026-09-22 04:39:22.653406
+277,R0278,Carlo Reyes,Audio Gear,Blue Yeti,o,['Gold'],Returned,31,7.04,218.24,2026-06-18 04:39:22.653406,2026-06-19 11:39:22.653406
+278,R0279,Urban Vlogs,Action Cam,DJI Action 3,o,['Bronze'],Returned,24,3.01,72.24,2026-07-18 04:39:22.653406,2026-07-19 04:39:22.653406
+279,R0280,Bright Films,Accessory,Lens Filters,o,['Bronze'],Returned,4,1.57,6.28,2026-09-08 04:39:22.653406,2026-09-08 08:39:22.653406
+280,R0281,Cinema Lab,Accessory,Memory Cards,o,['Bronze'],Cancelled,51,12.58,641.58,2026-11-23 04:39:22.653406,2026-11-25 07:39:22.653406
+281,R0282,Urban Vlogs,Laptop,Lenovo ThinkPad,o,['Bronze'],Returned,8,7.93,63.44,2026-11-02 04:39:22.653406,2026-11-02 12:39:22.653406
+282,R0283,Rudo Association,Camera Gear,Canon EOS R5,o,['Bronze'],Active,44,4.27,187.88,2026-10-14 04:39:22.653406,2026-10-16 00:39:22.653406
+283,R0284,Bright Films,Drone,DJI Mavic 3,o,['Bronze'],Returned,68,7.24,492.32,2026-12-24 04:39:22.653406,2026-12-27 00:39:22.653406
+284,R0285,Creative Studio,Laptop,Lenovo ThinkPad,o,['Silver'],Returned,20,4.77,95.4,2026-06-29 04:39:22.653406,2026-06-30 00:39:22.653406
+285,R0286,EventCo,Laptop,Lenovo ThinkPad,o,['Silver'],Returned,1,9.74,9.74,2026-07-16 04:39:22.653406,2026-07-16 05:39:22.653406
+286,R0287,EventCo,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Platinum'],Returned,38,9.35,355.3,2026-09-29 04:39:22.653406,2026-09-30 18:39:22.653406
+287,R0288,Skyline Media,Accessory,Lens Filters,o,['Bronze'],Returned,3,2.2,6.6,2026-11-07 04:39:22.653406,2026-11-07 07:39:22.653406
+288,R0289,Urban Vlogs,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Bronze'],Active,10,8.91,89.1,2026-09-28 04:39:22.653406,2026-09-28 14:39:22.653406
+289,R0290,TechHub Inc.,Accessory,Manfrotto Tripod,o,['Bronze'],Returned,44,4.22,185.68,2026-10-28 04:39:22.653406,2026-10-30 00:39:22.653406
+290,R0291,Anna Lopez,Action Cam,GoPro Hero 11,o,['Bronze'],Returned,2,2.69,5.38,2026-07-15 04:39:22.653406,2026-07-15 06:39:22.653406
+291,R0292,EventCo,Accessory,Memory Cards,o,['Platinum'],Returned,73,11.76,858.48,2026-12-02 04:39:22.653406,2026-12-05 05:39:22.653406
+292,R0293,Creative Studio,Audio Gear,Rode NT-USB,o,['Bronze'],Returned,15,7.87,118.05,2026-10-23 04:39:22.653406,2026-10-23 19:39:22.653406
+293,R0294,Creative Studio,Drone,DJI Mini 3,o,['Platinum'],Overdue,49,12.98,636.02,2026-11-17 04:39:22.653406,2026-11-19 05:39:22.653406
+294,R0295,Skyline Media,Laptop,Dell XPS 15,o,['Bronze'],Returned,50,3.18,159.0,2026-09-10 04:39:22.653406,2026-09-12 06:39:22.653406
+295,R0296,Carlo Reyes,Action Cam,DJI Action 3,o,['Bronze'],Returned,9,4.27,38.43,2026-12-26 04:39:22.653406,2026-12-26 13:39:22.653406
+296,R0297,Urban Vlogs,Audio Gear,Rode NT-USB,o,['Platinum'],Returned,35,14.01,490.35,2026-07-16 04:39:22.653406,2026-07-17 15:39:22.653406
+297,R0298,Visual Arts Org,Camera Gear,Nikon Z6,o,['Bronze'],Returned,22,2.15,47.3,2026-08-14 04:39:22.653406,2026-08-15 02:39:22.653406
+298,R0299,Visual Arts Org,Accessory,Memory Cards,o,['Silver'],Returned,72,12.68,912.96,2026-12-28 04:39:22.653406,2026-12-31 04:39:22.653406
+299,R0300,Rudo Association,Drone,DJI Mavic 3,o,['Bronze'],Returned,14,12.29,172.06,2026-06-17 04:39:22.653406,2026-06-17 18:39:22.653406
+300,R0301,John Dela Cruz,Action Cam,DJI Action 3,o,['Platinum'],Cancelled,37,12.5,462.5,2026-09-13 04:39:22.653406,2026-09-14 17:39:22.653406
+301,R0302,EventCo,Drone,Autel EVO II,o,['Silver'],Returned,26,13.76,357.76,2026-08-10 04:39:22.653406,2026-08-11 06:39:22.653406
+302,R0303,Carlo Reyes,Laptop,Lenovo ThinkPad,o,['Bronze'],Returned,42,6.8,285.6,2026-06-22 04:39:22.653406,2026-06-23 22:39:22.653406
+303,R0304,Cinema Lab,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Silver'],Returned,72,7.43,534.96,2026-05-27 04:39:22.653406,2026-05-30 04:39:22.653406
+304,R0305,Urban Vlogs,Camera Gear,Fujifilm X-T4,o,['Platinum'],Overdue,32,7.75,248.0,2026-10-26 04:39:22.653406,2026-10-27 12:39:22.653406
+305,R0306,Rudo Association,Laptop,MacBook Pro 16,o,['Gold'],Returned,23,7.42,170.66,2026-12-24 04:39:22.653406,2026-12-25 03:39:22.653406
+306,R0307,Media Group PH,Laptop,Lenovo ThinkPad,o,['Bronze'],Active,25,6.3,157.5,2026-11-23 04:39:22.653406,2026-11-24 05:39:22.653406
+307,R0308,Bright Films,Drone,DJI Osmo,o,['Silver'],Returned,53,13.74,728.22,2026-11-08 04:39:22.653406,2026-11-10 09:39:22.653406
+308,R0309,Urban Vlogs,Camera Gear,Nikon Z6,o,['Bronze'],Returned,39,3.08,120.12,2026-09-24 04:39:22.653406,2026-09-25 19:39:22.653406
+309,R0310,Cinema Lab,Accessory,External Hard Drive,o,['Bronze'],Returned,67,9.97,667.99,2026-11-29 04:39:22.653406,2026-12-01 23:39:22.653406
+310,R0311,Maria Santos,Camera Gear,Sony A7 III,o,['Bronze'],Overdue,42,3.38,141.96,2026-05-28 04:39:22.653406,2026-05-29 22:39:22.653406
+311,R0312,Media Group PH,Audio Gear,Sony WH-1000XM4,o,['Silver'],Returned,29,8.19,237.51,2026-12-21 04:39:22.653406,2026-12-22 09:39:22.653406
+312,R0313,EventCo,Camera Gear,Nikon Z6,o,['Bronze'],Returned,27,12.15,328.05,2026-06-20 04:39:22.653406,2026-06-21 07:39:22.653406
+313,R0314,Anna Lopez,Laptop,Dell XPS 15,o,['Gold'],Returned,57,5.71,325.47,2026-12-28 04:39:22.653406,2026-12-30 13:39:22.653406
+314,R0315,TechHub Inc.,Laptop,Dell XPS 15,o,['Silver'],Returned,27,11.54,311.58,2026-11-25 04:39:22.653406,2026-11-26 07:39:22.653406
+315,R0316,Anna Lopez,Accessory,Memory Cards,o,['Silver'],Active,66,11.79,778.14,2026-09-13 04:39:22.653406,2026-09-15 22:39:22.653406
+316,R0317,Creative Studio,Drone,DJI Osmo,o,['Bronze'],Returned,38,8.74,332.12,2026-06-29 04:39:22.653406,2026-06-30 18:39:22.653406
+317,R0318,Rudo Association,Accessory,Manfrotto Tripod,o,['Bronze'],Returned,52,6.86,356.72,2026-10-17 04:39:22.653406,2026-10-19 08:39:22.653406
+318,R0319,John Dela Cruz,Accessory,External Hard Drive,o,['Gold'],Returned,8,3.52,28.16,2026-06-29 04:39:22.653406,2026-06-29 12:39:22.653406
+319,R0320,Media Group PH,Audio Gear,Shure SM7B,o,['Bronze'],Returned,68,11.25,765.0,2026-09-20 04:39:22.653406,2026-09-23 00:39:22.653406
+320,R0321,EventCo,Accessory,External Hard Drive,o,['Silver'],Returned,27,10.16,274.32,2026-10-24 04:39:22.653406,2026-10-25 07:39:22.653406
+321,R0322,Pixel Productions,Action Cam,GoPro Hero 11,o,['Silver'],Returned,36,11.17,402.12,2026-06-09 04:39:22.653406,2026-06-10 16:39:22.653406
+322,R0323,Visual Arts Org,Accessory,Manfrotto Tripod,o,['Bronze'],Returned,69,12.66,873.54,2026-07-26 04:39:22.653406,2026-07-29 01:39:22.653406
+323,R0324,Bright Films,Drone,Autel EVO II,o,['Gold'],Active,38,4.57,173.66,2026-06-05 04:39:22.653406,2026-06-06 18:39:22.653406
+324,R0325,EventCo,Audio Gear,Shure SM7B,o,['Platinum'],Returned,47,5.39,253.33,2026-08-28 04:39:22.653406,2026-08-30 03:39:22.653406
+325,R0326,Skyline Media,Audio Gear,Sony WH-1000XM4,o,['Platinum'],Returned,12,13.81,165.72,2026-08-25 04:39:22.653406,2026-08-25 16:39:22.653406
+326,R0327,Creative Studio,Audio Gear,Blue Yeti,o,['Bronze'],Returned,62,2.86,177.32,2026-12-24 04:39:22.653406,2026-12-26 18:39:22.653406
+327,R0328,Visual Arts Org,Laptop,Dell XPS 15,o,['Bronze'],Active,60,9.5,570.0,2026-08-21 04:39:22.653406,2026-08-23 16:39:22.653406
+328,R0329,TechHub Inc.,Camera Gear,Sony A7 III,o,['Bronze'],Returned,68,12.17,827.56,2026-06-19 04:39:22.653406,2026-06-22 00:39:22.653406
+329,R0330,Cinema Lab,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Bronze'],Returned,72,10.29,740.88,2026-08-13 04:39:22.653406,2026-08-16 04:39:22.653406
+330,R0331,Urban Vlogs,Drone,DJI Mavic 3,o,['Bronze'],Returned,31,9.69,300.39,2026-07-03 04:39:22.653406,2026-07-04 11:39:22.653406
+331,R0332,Bright Films,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Bronze'],Returned,29,2.91,84.39,2026-06-23 04:39:22.653406,2026-06-24 09:39:22.653406
+332,R0333,TechHub Inc.,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Bronze'],Returned,11,7.59,83.49,2026-06-28 04:39:22.653406,2026-06-28 15:39:22.653406
+333,R0334,EventCo,Accessory,Lens Filters,o,['Platinum'],Returned,21,3.73,78.33,2026-10-24 04:39:22.653406,2026-10-25 01:39:22.653406
+334,R0335,Anna Lopez,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Bronze'],Returned,54,12.81,691.74,2026-05-14 04:39:22.653406,2026-05-16 10:39:22.653406
+335,R0336,TechHub Inc.,Drone,Autel EVO II,o,['Bronze'],Active,63,5.7,359.1,2026-09-05 04:39:22.653406,2026-09-07 19:39:22.653406
+336,R0337,Creative Studio,Audio Gear,Shure SM7B,o,['Bronze'],Returned,40,9.71,388.4,2026-11-04 04:39:22.653406,2026-11-05 20:39:22.653406
+337,R0338,TechHub Inc.,Drone,DJI Mini 3,o,['Silver'],Overdue,73,11.55,843.15,2026-12-01 04:39:22.653406,2026-12-04 05:39:22.653406
+338,R0339,Rudo Association,Camera Gear,Sony A7 III,o,['Bronze'],Returned,52,12.14,631.28,2026-10-14 04:39:22.653406,2026-10-16 08:39:22.653406
+339,R0340,Urban Vlogs,Camera Gear,Sony A7 III,o,['Gold'],Returned,41,3.04,124.64,2026-06-07 04:39:22.653406,2026-06-08 21:39:22.653406
+340,R0341,TechHub Inc.,Laptop,MacBook Pro 16,o,['Silver'],Returned,38,6.18,234.84,2026-12-09 04:39:22.653406,2026-12-10 18:39:22.653406
+341,R0342,Anna Lopez,Drone,DJI Mavic 3,o,['Bronze'],Returned,34,13.9,472.6,2026-09-18 04:39:22.653406,2026-09-19 14:39:22.653406
+342,R0343,Carlo Reyes,Audio Gear,Rode NT-USB,o,['Bronze'],Returned,43,1.94,83.42,2026-11-08 04:39:22.653406,2026-11-09 23:39:22.653406
+343,R0344,Urban Vlogs,Camera Gear,Fujifilm X-T4,o,['Bronze'],Returned,54,3.88,209.52,2026-11-28 04:39:22.653406,2026-11-30 10:39:22.653406
+344,R0345,Skyline Media,Accessory,Lens Filters,o,['Gold'],Returned,52,7.16,372.32,2026-08-09 04:39:22.653406,2026-08-11 08:39:22.653406
+345,R0346,Carlo Reyes,Accessory,External Hard Drive,o,['Bronze'],Returned,33,6.39,210.87,2026-07-15 04:39:22.653406,2026-07-16 13:39:22.653406
+346,R0347,Creative Studio,Drone,Autel EVO II,o,['Bronze'],Returned,22,4.47,98.34,2026-09-04 04:39:22.653406,2026-09-05 02:39:22.653406
+347,R0348,Skyline Media,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Silver'],Returned,49,3.9,191.1,2026-08-05 04:39:22.653406,2026-08-07 05:39:22.653406
+348,R0349,Skyline Media,Drone,DJI Mavic 3,o,['Bronze'],Overdue,49,9.02,441.98,2026-08-07 04:39:22.653406,2026-08-09 05:39:22.653406
+349,R0350,Creative Studio,Action Cam,GoPro Hero 11,o,['Silver'],Overdue,63,14.96,942.48,2026-07-01 04:39:22.653406,2026-07-03 19:39:22.653406
+350,R0351,Maria Santos,Camera Gear,Fujifilm X-T4,o,['Bronze'],Returned,71,9.54,677.34,2026-10-01 04:39:22.653406,2026-10-04 03:39:22.653406
+351,R0352,Bright Films,Accessory,External Hard Drive,o,['Gold'],Returned,51,4.33,220.83,2026-12-10 04:39:22.653406,2026-12-12 07:39:22.653406
+352,R0353,Rudo Association,Audio Gear,Blue Yeti,o,['Bronze'],Returned,62,4.27,264.74,2026-06-11 04:39:22.653406,2026-06-13 18:39:22.653406
+353,R0354,Creative Studio,Accessory,Memory Cards,o,['Silver'],Returned,49,1.99,97.51,2026-06-12 04:39:22.653406,2026-06-14 05:39:22.653406
+354,R0355,John Dela Cruz,Audio Gear,Sony WH-1000XM4,o,['Bronze'],Returned,16,9.13,146.08,2026-05-31 04:39:22.653406,2026-05-31 20:39:22.653406
+355,R0356,Cinema Lab,Accessory,Memory Cards,o,['Bronze'],Returned,1,11.97,11.97,2026-11-04 04:39:22.653406,2026-11-04 05:39:22.653406
+356,R0357,Pixel Productions,Audio Gear,Blue Yeti,o,['Silver'],Returned,66,8.72,575.52,2026-09-03 04:39:22.653406,2026-09-05 22:39:22.653406
+357,R0358,John Dela Cruz,Camera Gear,Canon EOS R5,o,['Bronze'],Returned,38,11.83,449.54,2026-09-22 04:39:22.653406,2026-09-23 18:39:22.653406
+358,R0359,Skyline Media,Action Cam,GoPro Hero 11,o,['Bronze'],Returned,1,6.01,6.01,2026-07-07 04:39:22.653406,2026-07-07 05:39:22.653406
+359,R0360,Visual Arts Org,Laptop,MacBook Pro 16,o,['Gold'],Returned,3,6.54,19.62,2026-12-01 04:39:22.653406,2026-12-01 07:39:22.653406
+360,R0361,Carlo Reyes,Accessory,External Hard Drive,o,['Bronze'],Returned,34,7.02,238.68,2026-08-08 04:39:22.653406,2026-08-09 14:39:22.653406
+361,R0362,Maria Santos,Accessory,Manfrotto Tripod,o,['Bronze'],Cancelled,55,3.61,198.55,2026-11-07 04:39:22.653406,2026-11-09 11:39:22.653406
+362,R0363,Visual Arts Org,Action Cam,DJI Action 3,o,['Bronze'],Returned,7,10.4,72.8,2026-07-17 04:39:22.653406,2026-07-17 11:39:22.653406
+363,R0364,Anna Lopez,Audio Gear,Rode NT-USB,o,['Platinum'],Returned,57,4.5,256.5,2026-12-15 04:39:22.653406,2026-12-17 13:39:22.653406
+364,R0365,Anna Lopez,Camera Gear,Canon EOS R5,o,['Silver'],Returned,59,8.32,490.88,2026-07-24 04:39:22.653406,2026-07-26 15:39:22.653406
+365,R0366,Urban Vlogs,Accessory,External Hard Drive,o,['Silver'],Returned,54,6.08,328.32,2026-12-28 04:39:22.653406,2026-12-30 10:39:22.653406
+366,R0367,TechHub Inc.,Audio Gear,Blue Yeti,o,['Bronze'],Overdue,67,13.48,903.16,2026-08-13 04:39:22.653406,2026-08-15 23:39:22.653406
+367,R0368,EventCo,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Bronze'],Returned,8,2.84,22.72,2026-08-17 04:39:22.653406,2026-08-17 12:39:22.653406
+368,R0369,John Dela Cruz,Drone,DJI Osmo,o,['Silver'],Returned,32,13.05,417.6,2026-10-04 04:39:22.653406,2026-10-05 12:39:22.653406
+369,R0370,Bright Films,Drone,Autel EVO II,o,['Gold'],Returned,68,14.25,969.0,2026-11-11 04:39:22.653406,2026-11-14 00:39:22.653406
+370,R0371,Urban Vlogs,Audio Gear,Rode NT-USB,o,['Bronze'],Returned,14,5.46,76.44,2026-11-05 04:39:22.653406,2026-11-05 18:39:22.653406
+371,R0372,John Dela Cruz,Audio Gear,Blue Yeti,o,['Bronze'],Returned,7,10.05,70.35,2026-10-21 04:39:22.653406,2026-10-21 11:39:22.653406
+372,R0373,Cinema Lab,Accessory,Memory Cards,o,['Bronze'],Returned,23,12.95,297.85,2026-09-02 04:39:22.653406,2026-09-03 03:39:22.653406
+373,R0374,Pixel Productions,Camera Gear,Sony A7 III,o,['Bronze'],Returned,19,9.37,178.03,2026-11-17 04:39:22.653406,2026-11-17 23:39:22.653406
+374,R0375,Maria Santos,Laptop,Asus ROG,o,['Bronze'],Returned,2,13.79,27.58,2026-11-26 04:39:22.653406,2026-11-26 06:39:22.653406
+375,R0376,Bright Films,Audio Gear,Shure SM7B,o,['Bronze'],Returned,20,6.03,120.6,2026-09-20 04:39:22.653406,2026-09-21 00:39:22.653406
+376,R0377,Media Group PH,Accessory,Lens Filters,o,['Gold'],Returned,67,9.47,634.49,2026-09-30 04:39:22.653406,2026-10-02 23:39:22.653406
+377,R0378,Urban Vlogs,Laptop,Asus ROG,o,['Silver'],Returned,20,9.93,198.6,2026-10-26 04:39:22.653406,2026-10-27 00:39:22.653406
+378,R0379,Maria Santos,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Silver'],Returned,9,7.39,66.51,2026-11-01 04:39:22.653406,2026-11-01 13:39:22.653406
+379,R0380,Maria Santos,Audio Gear,Rode NT-USB,o,['Silver'],Returned,24,3.04,72.96,2026-10-18 04:39:22.653406,2026-10-19 04:39:22.653406
+380,R0381,Bright Films,Audio Gear,Sony WH-1000XM4,o,['Bronze'],Active,59,13.58,801.22,2026-09-18 04:39:22.653406,2026-09-20 15:39:22.653406
+381,R0382,Pixel Productions,Camera Gear,Sony A7 III,o,['Silver'],Returned,14,11.51,161.14,2026-11-23 04:39:22.653406,2026-11-23 18:39:22.653406
+382,R0383,Media Group PH,Action Cam,GoPro Hero 11,o,['Silver'],Active,25,4.98,124.5,2026-06-04 04:39:22.653406,2026-06-05 05:39:22.653406
+383,R0384,Maria Santos,Audio Gear,Blue Yeti,o,['Bronze'],Returned,4,3.29,13.16,2026-06-11 04:39:22.653406,2026-06-11 08:39:22.653406
+384,R0385,John Dela Cruz,Audio Gear,Blue Yeti,o,['Bronze'],Returned,37,1.75,64.75,2026-10-06 04:39:22.653406,2026-10-07 17:39:22.653406
+385,R0386,Creative Studio,Accessory,External Hard Drive,o,['Silver'],Returned,42,9.28,389.76,2026-10-26 04:39:22.653406,2026-10-27 22:39:22.653406
+386,R0387,John Dela Cruz,Accessory,Manfrotto Tripod,o,['Bronze'],Returned,34,8.98,305.32,2026-10-13 04:39:22.653406,2026-10-14 14:39:22.653406
+387,R0388,Urban Vlogs,Accessory,External Hard Drive,o,['Bronze'],Returned,27,13.65,368.55,2026-09-24 04:39:22.653406,2026-09-25 07:39:22.653406
+388,R0389,Media Group PH,Drone,DJI Mavic 3,o,['Silver'],Returned,40,4.88,195.2,2026-07-05 04:39:22.653406,2026-07-06 20:39:22.653406
+389,R0390,Maria Santos,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Bronze'],Returned,71,9.24,656.04,2026-10-05 04:39:22.653406,2026-10-08 03:39:22.653406
+390,R0391,Cinema Lab,Camera Gear,Canon EOS R5,o,['Bronze'],Returned,26,6.96,180.96,2026-11-19 04:39:22.653406,2026-11-20 06:39:22.653406
+391,R0392,Bright Films,Drone,Autel EVO II,o,['Silver'],Returned,46,2.13,97.98,2026-07-06 04:39:22.653406,2026-07-08 02:39:22.653406
+392,R0393,Carlo Reyes,Laptop,MacBook Pro 16,o,['Bronze'],Returned,65,2.62,170.3,2026-06-18 04:39:22.653406,2026-06-20 21:39:22.653406
+393,R0394,Visual Arts Org,Camera Gear,Sony A7 III,o,['Bronze'],Returned,26,2.42,62.92,2026-05-24 04:39:22.653406,2026-05-25 06:39:22.653406
+394,R0395,Media Group PH,Accessory,External Hard Drive,o,['Bronze'],Returned,40,7.4,296.0,2026-10-24 04:39:22.653406,2026-10-25 20:39:22.653406
+395,R0396,Anna Lopez,Action Cam,DJI Action 3,o,['Bronze'],Active,59,5.51,325.09,2026-12-26 04:39:22.653406,2026-12-28 15:39:22.653406
+396,R0397,Rudo Association,Audio Gear,Blue Yeti,o,['Silver'],Returned,54,7.93,428.22,2026-09-01 04:39:22.653406,2026-09-03 10:39:22.653406
+397,R0398,Urban Vlogs,Camera Gear,Canon EOS R5,o,['Bronze'],Returned,24,14.15,339.6,2026-07-21 04:39:22.653406,2026-07-22 04:39:22.653406
+398,R0399,Creative Studio,Laptop,Asus ROG,o,['Bronze'],Returned,56,4.4,246.4,2026-06-18 04:39:22.653406,2026-06-20 12:39:22.653406
+399,R0400,Bright Films,Camera Gear,Nikon Z6,o,['Silver'],Returned,20,3.69,73.8,2026-08-02 04:39:22.653406,2026-08-03 00:39:22.653406
+400,R0401,EventCo,Laptop,MacBook Pro 16,o,['Bronze'],Returned,62,14.4,892.8,2026-12-25 04:39:22.653406,2026-12-27 18:39:22.653406
+401,R0402,Skyline Media,Drone,DJI Mini 3,o,['Bronze'],Returned,73,11.91,869.43,2026-07-25 04:39:22.653406,2026-07-28 05:39:22.653406
+402,R0403,Anna Lopez,Accessory,External Hard Drive,o,['Silver'],Returned,73,6.25,456.25,2026-09-19 04:39:22.653406,2026-09-22 05:39:22.653406
+403,R0404,Creative Studio,Action Cam,GoPro Hero 11,o,['Bronze'],Returned,61,10.79,658.19,2026-06-24 04:39:22.653406,2026-06-26 17:39:22.653406
+404,R0405,Cinema Lab,Audio Gear,Shure SM7B,o,['Bronze'],Returned,25,4.83,120.75,2026-09-21 04:39:22.653406,2026-09-22 05:39:22.653406
+405,R0406,Anna Lopez,Audio Gear,Blue Yeti,o,['Bronze'],Returned,44,14.56,640.64,2026-08-23 04:39:22.653406,2026-08-25 00:39:22.653406
+406,R0407,Pixel Productions,Drone,DJI Osmo,o,['Bronze'],Returned,12,6.37,76.44,2026-06-26 04:39:22.653406,2026-06-26 16:39:22.653406
+407,R0408,Maria Santos,Accessory,Memory Cards,o,['Silver'],Returned,59,13.88,818.92,2026-11-18 04:39:22.653406,2026-11-20 15:39:22.653406
+408,R0409,Pixel Productions,Accessory,Manfrotto Tripod,o,['Silver'],Returned,17,14.33,243.61,2026-07-07 04:39:22.653406,2026-07-07 21:39:22.653406
+409,R0410,Urban Vlogs,Laptop,MacBook Pro 16,o,['Bronze'],Returned,47,2.67,125.49,2026-08-01 04:39:22.653406,2026-08-03 03:39:22.653406
+410,R0411,Urban Vlogs,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Bronze'],Active,8,10.13,81.04,2026-08-02 04:39:22.653406,2026-08-02 12:39:22.653406
+411,R0412,Cinema Lab,Laptop,Lenovo ThinkPad,o,['Bronze'],Active,70,14.74,1031.8,2026-12-09 04:39:22.653406,2026-12-12 02:39:22.653406
+412,R0413,Urban Vlogs,Drone,DJI Mavic 3,o,['Bronze'],Returned,12,4.49,53.88,2026-10-14 04:39:22.653406,2026-10-14 16:39:22.653406
+413,R0414,Cinema Lab,Drone,DJI Mavic 3,o,['Bronze'],Returned,26,2.03,52.78,2026-05-23 04:39:22.653406,2026-05-24 06:39:22.653406
+414,R0415,Bright Films,Accessory,Lens Filters,o,['Platinum'],Returned,16,13.99,223.84,2026-10-11 04:39:22.653406,2026-10-11 20:39:22.653406
+415,R0416,Maria Santos,Accessory,Manfrotto Tripod,o,['Gold'],Cancelled,26,9.17,238.42,2026-09-25 04:39:22.653406,2026-09-26 06:39:22.653406
+416,R0417,TechHub Inc.,Drone,DJI Mavic 3,o,['Silver'],Active,14,3.13,43.82,2026-05-20 04:39:22.653406,2026-05-20 18:39:22.653406
+417,R0418,Media Group PH,Action Cam,DJI Action 3,o,['Bronze'],Returned,9,4.1,36.9,2026-07-24 04:39:22.653406,2026-07-24 13:39:22.653406
+418,R0419,John Dela Cruz,Audio Gear,Blue Yeti,o,['Bronze'],Returned,59,14.25,840.75,2026-08-03 04:39:22.653406,2026-08-05 15:39:22.653406
+419,R0420,Media Group PH,Laptop,Asus ROG,o,['Silver'],Returned,39,7.64,297.96,2026-11-16 04:39:22.653406,2026-11-17 19:39:22.653406
+420,R0421,Skyline Media,Action Cam,GoPro Hero 11,o,['Silver'],Active,17,10.28,174.76,2026-10-12 04:39:22.653406,2026-10-12 21:39:22.653406
+421,R0422,Anna Lopez,Audio Gear,Sony WH-1000XM4,o,['Silver'],Returned,60,7.99,479.4,2026-09-21 04:39:22.653406,2026-09-23 16:39:22.653406
+422,R0423,Pixel Productions,Laptop,Dell XPS 15,o,['Silver'],Active,37,8.66,320.42,2026-12-17 04:39:22.653406,2026-12-18 17:39:22.653406
+423,R0424,EventCo,Camera Gear,Canon EOS R5,o,['Gold'],Returned,55,6.96,382.8,2026-06-21 04:39:22.653406,2026-06-23 11:39:22.653406
+424,R0425,Rudo Association,Audio Gear,Blue Yeti,o,['Gold'],Cancelled,15,12.35,185.25,2026-05-17 04:39:22.653406,2026-05-17 19:39:22.653406
+425,R0426,Maria Santos,Action Cam,DJI Action 3,o,['Bronze'],Returned,25,11.46,286.5,2026-10-21 04:39:22.653406,2026-10-22 05:39:22.653406
+426,R0427,Rudo Association,Laptop,Dell XPS 15,o,['Silver'],Returned,16,7.26,116.16,2026-08-29 04:39:22.653406,2026-08-29 20:39:22.653406
+427,R0428,Skyline Media,Audio Gear,Shure SM7B,o,['Bronze'],Returned,66,1.83,120.78,2026-10-30 04:39:22.653406,2026-11-01 22:39:22.653406
+428,R0429,Creative Studio,Accessory,Lens Filters,o,['Bronze'],Returned,34,1.79,60.86,2026-05-26 04:39:22.653406,2026-05-27 14:39:22.653406
+429,R0430,Skyline Media,Camera Gear,Fujifilm X-T4,o,['Bronze'],Returned,13,6.68,86.84,2026-08-17 04:39:22.653406,2026-08-17 17:39:22.653406
+430,R0431,John Dela Cruz,Action Cam,GoPro Hero 11,o,['Bronze'],Active,39,1.63,63.57,2026-06-11 04:39:22.653406,2026-06-12 19:39:22.653406
+431,R0432,John Dela Cruz,Drone,DJI Mavic 3,o,['Bronze'],Returned,62,2.7,167.4,2026-07-14 04:39:22.653406,2026-07-16 18:39:22.653406
+432,R0433,EventCo,Action Cam,GoPro Hero 11,o,['Bronze'],Returned,57,9.34,532.38,2026-09-11 04:39:22.653406,2026-09-13 13:39:22.653406
+433,R0434,Visual Arts Org,Drone,DJI Osmo,o,['Bronze'],Returned,10,2.74,27.4,2026-08-24 04:39:22.653406,2026-08-24 14:39:22.653406
+434,R0435,Anna Lopez,Audio Gear,Rode NT-USB,o,['Bronze'],Returned,5,11.39,56.95,2026-11-06 04:39:22.653406,2026-11-06 09:39:22.653406
+435,R0436,Urban Vlogs,Drone,DJI Mini 3,o,['Bronze'],Returned,3,7.81,23.43,2026-09-10 04:39:22.653406,2026-09-10 07:39:22.653406
+436,R0437,Carlo Reyes,Drone,Autel EVO II,o,['Bronze'],Returned,30,13.01,390.3,2026-10-06 04:39:22.653406,2026-10-07 10:39:22.653406
+437,R0438,Creative Studio,Audio Gear,Shure SM7B,o,['Bronze'],Overdue,62,9.45,585.9,2026-11-05 04:39:22.653406,2026-11-07 18:39:22.653406
+438,R0439,Bright Films,Accessory,External Hard Drive,o,['Silver'],Cancelled,65,13.79,896.35,2026-12-06 04:39:22.653406,2026-12-08 21:39:22.653406
+439,R0440,Rudo Association,Camera Gear,Canon EOS R5,o,['Bronze'],Returned,73,2.98,217.54,2026-09-11 04:39:22.653406,2026-09-14 05:39:22.653406
+440,R0441,EventCo,Audio Gear,Rode NT-USB,o,['Bronze'],Returned,68,4.45,302.6,2026-06-19 04:39:22.653406,2026-06-22 00:39:22.653406
+441,R0442,Carlo Reyes,Accessory,Lens Filters,o,['Gold'],Returned,61,5.0,305.0,2026-09-14 04:39:22.653406,2026-09-16 17:39:22.653406
+442,R0443,Anna Lopez,Drone,DJI Mini 3,o,['Silver'],Returned,70,14.76,1033.2,2026-07-15 04:39:22.653406,2026-07-18 02:39:22.653406
+443,R0444,TechHub Inc.,Drone,DJI Osmo,o,['Bronze'],Returned,46,9.61,442.06,2026-07-14 04:39:22.653406,2026-07-16 02:39:22.653406
+444,R0445,EventCo,Camera Gear,Nikon Z6,o,['Bronze'],Returned,25,11.54,288.5,2026-05-17 04:39:22.653406,2026-05-18 05:39:22.653406
+445,R0446,Media Group PH,Camera Gear,Sony A7 III,o,['Silver'],Returned,59,6.92,408.28,2026-08-14 04:39:22.653406,2026-08-16 15:39:22.653406
+446,R0447,Bright Films,Laptop,Dell XPS 15,o,['Bronze'],Returned,63,4.61,290.43,2026-08-31 04:39:22.653406,2026-09-02 19:39:22.653406
+447,R0448,Urban Vlogs,Camera Gear,Nikon Z6,o,['Bronze'],Returned,57,4.48,255.36,2026-05-16 04:39:22.653406,2026-05-18 13:39:22.653406
+448,R0449,Media Group PH,Accessory,Manfrotto Tripod,o,['Bronze'],Returned,6,12.31,73.86,2026-07-06 04:39:22.653406,2026-07-06 10:39:22.653406
+449,R0450,Bright Films,Accessory,Lens Filters,o,['Gold'],Returned,47,4.42,207.74,2026-05-22 04:39:22.653406,2026-05-24 03:39:22.653406
+450,R0451,John Dela Cruz,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Gold'],Returned,20,14.93,298.6,2026-07-13 04:39:22.653406,2026-07-14 00:39:22.653406
+451,R0452,Rudo Association,Camera Gear,Sony A7 III,o,['Bronze'],Returned,35,11.74,410.9,2026-07-14 04:39:22.653406,2026-07-15 15:39:22.653406
+452,R0453,TechHub Inc.,Camera Gear,Fujifilm X-T4,o,['Silver'],Returned,17,3.58,60.86,2026-10-20 04:39:22.653406,2026-10-20 21:39:22.653406
+453,R0454,Pixel Productions,Laptop,MacBook Pro 16,o,['Gold'],Returned,13,4.52,58.76,2026-08-10 04:39:22.653406,2026-08-10 17:39:22.653406
+454,R0455,Urban Vlogs,Drone,DJI Mavic 3,o,['Bronze'],Returned,73,13.58,991.34,2026-08-22 04:39:22.653406,2026-08-25 05:39:22.653406
+455,R0456,Bright Films,Laptop,Lenovo ThinkPad,o,['Bronze'],Returned,11,13.35,146.85,2026-07-19 04:39:22.653406,2026-07-19 15:39:22.653406
+456,R0457,Skyline Media,Laptop,Lenovo ThinkPad,o,['Platinum'],Returned,29,13.5,391.5,2026-10-13 04:39:22.653406,2026-10-14 09:39:22.653406
+457,R0458,Maria Santos,Drone,DJI Mavic 3,o,['Bronze'],Returned,42,12.43,522.06,2026-06-22 04:39:22.653406,2026-06-23 22:39:22.653406
+458,R0459,Visual Arts Org,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Bronze'],Returned,25,8.94,223.5,2026-11-16 04:39:22.653406,2026-11-17 05:39:22.653406
+459,R0460,Carlo Reyes,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Bronze'],Returned,38,5.01,190.38,2026-09-23 04:39:22.653406,2026-09-24 18:39:22.653406
+460,R0461,Maria Santos,Audio Gear,Shure SM7B,o,['Bronze'],Returned,48,8.19,393.12,2026-11-27 04:39:22.653406,2026-11-29 04:39:22.653406
+461,R0462,Skyline Media,Accessory,External Hard Drive,o,['Bronze'],Cancelled,37,4.47,165.39,2026-12-04 04:39:22.653406,2026-12-05 17:39:22.653406
+462,R0463,EventCo,Camera Gear,Sony A7 III,o,['Bronze'],Returned,28,2.53,70.84,2026-08-02 04:39:22.653406,2026-08-03 08:39:22.653406
+463,R0464,TechHub Inc.,Action Cam,GoPro Hero 11,o,['Gold'],Active,40,13.42,536.8,2026-07-14 04:39:22.653406,2026-07-15 20:39:22.653406
+464,R0465,Bright Films,Audio Gear,Rode NT-USB,o,['Gold'],Returned,58,9.21,534.18,2026-06-22 04:39:22.653406,2026-06-24 14:39:22.653406
+465,R0466,Maria Santos,Drone,DJI Osmo,o,['Bronze'],Returned,40,9.14,365.6,2026-06-15 04:39:22.653406,2026-06-16 20:39:22.653406
+466,R0467,Urban Vlogs,Camera Gear,Nikon Z6,o,['Bronze'],Returned,6,8.54,51.24,2026-08-01 04:39:22.653406,2026-08-01 10:39:22.653406
+467,R0468,Maria Santos,Camera Gear,Canon EOS R5,o,['Silver'],Returned,40,4.81,192.4,2026-07-11 04:39:22.653406,2026-07-12 20:39:22.653406
+468,R0469,John Dela Cruz,Laptop,Dell XPS 15,o,['Bronze'],Returned,59,3.67,216.53,2026-05-26 04:39:22.653406,2026-05-28 15:39:22.653406
+469,R0470,Cinema Lab,Laptop,Lenovo ThinkPad,o,['Silver'],Cancelled,45,10.92,491.4,2026-10-30 04:39:22.653406,2026-11-01 01:39:22.653406
+470,R0471,John Dela Cruz,Accessory,Lens Filters,o,['Bronze'],Active,63,10.94,689.22,2026-11-17 04:39:22.653406,2026-11-19 19:39:22.653406
+471,R0472,Cinema Lab,Camera Gear,Canon EOS R5,o,['Bronze'],Returned,7,13.4,93.8,2026-06-27 04:39:22.653406,2026-06-27 11:39:22.653406
+472,R0473,EventCo,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Gold'],Returned,58,7.78,451.24,2026-06-13 04:39:22.653406,2026-06-15 14:39:22.653406
+473,R0474,John Dela Cruz,Camera Gear,Canon EOS R5,o,['Bronze'],Active,23,1.57,36.11,2026-10-20 04:39:22.653406,2026-10-21 03:39:22.653406
+474,R0475,Rudo Association,Laptop,MacBook Pro 16,o,['Bronze'],Returned,53,11.54,611.62,2026-10-19 04:39:22.653406,2026-10-21 09:39:22.653406
+475,R0476,Media Group PH,Action Cam,DJI Action 3,o,['Bronze'],Returned,2,12.73,25.46,2026-12-20 04:39:22.653406,2026-12-20 06:39:22.653406
+476,R0477,Carlo Reyes,Drone,DJI Mavic 3,o,['Bronze'],Active,12,1.59,19.08,2026-12-23 04:39:22.653406,2026-12-23 16:39:22.653406
+477,R0478,EventCo,Accessory,Lens Filters,o,['Bronze'],Returned,13,9.83,127.79,2026-09-03 04:39:22.653406,2026-09-03 17:39:22.653406
+478,R0479,Carlo Reyes,Camera Gear,Canon EOS R5,o,['Bronze'],Returned,17,3.06,52.02,2026-08-19 04:39:22.653406,2026-08-19 21:39:22.653406
+479,R0480,EventCo,Accessory,Lens Filters,o,['Bronze'],Returned,60,1.62,97.2,2026-08-30 04:39:22.653406,2026-09-01 16:39:22.653406
+480,R0481,Bright Films,Accessory,External Hard Drive,o,['Bronze'],Returned,35,3.23,113.05,2026-12-10 04:39:22.653406,2026-12-11 15:39:22.653406
+481,R0482,Rudo Association,Accessory,Lens Filters,o,['Bronze'],Active,30,1.75,52.5,2026-12-23 04:39:22.653406,2026-12-24 10:39:22.653406
+482,R0483,Maria Santos,Laptop,Dell XPS 15,o,['Bronze'],Returned,63,6.79,427.77,2026-07-31 04:39:22.653406,2026-08-02 19:39:22.653406
+483,R0484,Urban Vlogs,Action Cam,GoPro Hero 11,o,['Silver'],Active,37,2.88,106.56,2026-11-25 04:39:22.653406,2026-11-26 17:39:22.653406
+484,R0485,Maria Santos,Laptop,Dell XPS 15,o,['Silver'],Returned,20,10.79,215.8,2026-07-20 04:39:22.653406,2026-07-21 00:39:22.653406
+485,R0486,Skyline Media,Laptop,MacBook Pro 16,o,['Bronze'],Returned,64,11.06,707.84,2026-10-10 04:39:22.653406,2026-10-12 20:39:22.653406
+486,R0487,Creative Studio,Drone,Autel EVO II,o,['Bronze'],Returned,17,9.36,159.12,2026-11-22 04:39:22.653406,2026-11-22 21:39:22.653406
+487,R0488,Rudo Association,Drone,DJI Mavic 3,o,['Bronze'],Returned,22,9.88,217.36,2026-12-09 04:39:22.653406,2026-12-10 02:39:22.653406
+488,R0489,Skyline Media,Drone,DJI Mini 3,o,['Bronze'],Returned,50,14.87,743.5,2026-11-04 04:39:22.653406,2026-11-06 06:39:22.653406
+489,R0490,Urban Vlogs,Action Cam,GoPro Hero 11,o,['Platinum'],Active,29,7.52,218.08,2026-12-26 04:39:22.653406,2026-12-27 09:39:22.653406
+490,R0491,Pixel Productions,Laptop,Asus ROG,o,['Bronze'],Returned,52,11.74,610.48,2026-05-20 04:39:22.653406,2026-05-22 08:39:22.653406
+491,R0492,Urban Vlogs,Drone,Autel EVO II,o,['Platinum'],Returned,29,1.8,52.2,2026-09-24 04:39:22.653406,2026-09-25 09:39:22.653406
+492,R0493,Urban Vlogs,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Silver'],Returned,32,11.9,380.8,2026-07-10 04:39:22.653406,2026-07-11 12:39:22.653406
+493,R0494,Skyline Media,Audio Gear,Rode NT-USB,o,['Bronze'],Returned,26,3.65,94.9,2026-12-25 04:39:22.653406,2026-12-26 06:39:22.653406
+494,R0495,Anna Lopez,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Gold'],Returned,29,14.25,413.25,2026-08-20 04:39:22.653406,2026-08-21 09:39:22.653406
+495,R0496,EventCo,Accessory,Lens Filters,o,['Silver'],Returned,13,13.03,169.39,2026-05-28 04:39:22.653406,2026-05-28 17:39:22.653406
+496,R0497,Bright Films,Drone,DJI Mini 3,o,['Silver'],Active,29,10.86,314.94,2026-09-06 04:39:22.653406,2026-09-07 09:39:22.653406
+497,R0498,Media Group PH,Action Cam,DJI Action 3,o,['Silver'],Returned,32,2.61,83.52,2026-12-05 04:39:22.653406,2026-12-06 12:39:22.653406
+498,R0499,Urban Vlogs,Laptop,Lenovo ThinkPad,o,['Bronze'],Returned,22,3.27,71.94,2026-11-24 04:39:22.653406,2026-11-25 02:39:22.653406
+499,R0500,Visual Arts Org,Audio Gear,Sony WH-1000XM4,o,['Bronze'],Active,56,7.34,411.04,2026-06-03 04:39:22.653406,2026-06-05 12:39:22.653406
+500,R0501,Cinema Lab,Audio Gear,Shure SM7B,o,['Silver'],Returned,47,7.17,336.99,2026-11-16 04:39:22.653406,2026-11-18 03:39:22.653406
+501,R0502,John Dela Cruz,Drone,Autel EVO II,o,['Bronze'],Returned,6,11.76,70.56,2026-11-26 04:39:22.653406,2026-11-26 10:39:22.653406
+502,R0503,Bright Films,Camera Gear,Canon EOS R5,o,['Bronze'],Returned,3,5.71,17.13,2026-07-10 04:39:22.653406,2026-07-10 07:39:22.653406
+503,R0504,Pixel Productions,Camera Gear,Nikon Z6,o,['Bronze'],Returned,38,4.6,174.8,2026-11-18 04:39:22.653406,2026-11-19 18:39:22.653406
+504,R0505,Maria Santos,Accessory,External Hard Drive,o,['Platinum'],Returned,35,1.92,67.2,2026-06-07 04:39:22.653406,2026-06-08 15:39:22.653406
+505,R0506,EventCo,Audio Gear,Rode NT-USB,o,['Bronze'],Returned,24,6.48,155.52,2026-05-28 04:39:22.653406,2026-05-29 04:39:22.653406
+506,R0507,Maria Santos,Accessory,External Hard Drive,o,['Bronze'],Returned,27,14.57,393.39,2026-11-03 04:39:22.653406,2026-11-04 07:39:22.653406
+507,R0508,Pixel Productions,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Bronze'],Returned,17,2.73,46.41,2026-05-21 04:39:22.653406,2026-05-21 21:39:22.653406
+508,R0509,John Dela Cruz,Action Cam,DJI Action 3,o,['Bronze'],Returned,27,12.9,348.3,2026-11-28 04:39:22.653406,2026-11-29 07:39:22.653406
+509,R0510,John Dela Cruz,Audio Gear,Rode NT-USB,o,['Bronze'],Returned,3,12.26,36.78,2026-11-01 04:39:22.653406,2026-11-01 07:39:22.653406
+510,R0511,Rudo Association,Drone,Autel EVO II,o,['Bronze'],Returned,53,13.81,731.93,2026-09-12 04:39:22.653406,2026-09-14 09:39:22.653406
+511,R0512,Maria Santos,Laptop,MacBook Pro 16,o,['Silver'],Returned,3,4.0,12.0,2026-05-28 04:39:22.653406,2026-05-28 07:39:22.653406
+512,R0513,Creative Studio,Audio Gear,Sony WH-1000XM4,o,['Bronze'],Active,25,1.52,38.0,2026-11-28 04:39:22.653406,2026-11-29 05:39:22.653406
+513,R0514,Pixel Productions,Accessory,External Hard Drive,o,['Bronze'],Returned,17,9.7,164.9,2026-08-05 04:39:22.653406,2026-08-05 21:39:22.653406
+514,R0515,Creative Studio,Action Cam,GoPro Hero 11,o,['Bronze'],Overdue,9,4.21,37.89,2026-11-17 04:39:22.653406,2026-11-17 13:39:22.653406
+515,R0516,Urban Vlogs,Drone,DJI Mavic 3,o,['Bronze'],Returned,63,10.3,648.9,2026-09-07 04:39:22.653406,2026-09-09 19:39:22.653406
+516,R0517,TechHub Inc.,Action Cam,DJI Action 3,o,['Gold'],Returned,2,12.27,24.54,2026-09-29 04:39:22.653406,2026-09-29 06:39:22.653406
+517,R0518,Anna Lopez,Camera Gear,Canon EOS R5,o,['Bronze'],Returned,64,7.65,489.6,2026-07-24 04:39:22.653406,2026-07-26 20:39:22.653406
+518,R0519,Urban Vlogs,Audio Gear,Shure SM7B,o,['Bronze'],Returned,21,2.48,52.08,2026-07-16 04:39:22.653406,2026-07-17 01:39:22.653406
+519,R0520,Visual Arts Org,Accessory,Manfrotto Tripod,o,['Silver'],Returned,38,5.44,206.72,2026-06-27 04:39:22.653406,2026-06-28 18:39:22.653406
+520,R0521,Visual Arts Org,Accessory,Memory Cards,o,['Bronze'],Returned,33,14.36,473.88,2026-10-29 04:39:22.653406,2026-10-30 13:39:22.653406
+521,R0522,Rudo Association,Accessory,External Hard Drive,o,['Bronze'],Returned,8,11.28,90.24,2026-11-08 04:39:22.653406,2026-11-08 12:39:22.653406
+522,R0523,Anna Lopez,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Bronze'],Active,41,4.77,195.57,2026-09-11 04:39:22.653406,2026-09-12 21:39:22.653406
+523,R0524,Skyline Media,Drone,DJI Osmo,o,['Bronze'],Active,46,3.42,157.32,2026-08-01 04:39:22.653406,2026-08-03 02:39:22.653406
+524,R0525,Carlo Reyes,Laptop,Lenovo ThinkPad,o,['Bronze'],Cancelled,54,9.85,531.9,2026-10-08 04:39:22.653406,2026-10-10 10:39:22.653406
+525,R0526,Urban Vlogs,Laptop,Asus ROG,o,['Bronze'],Returned,33,9.06,298.98,2026-10-20 04:39:22.653406,2026-10-21 13:39:22.653406
+526,R0527,Media Group PH,Camera Gear,Sony A7 III,o,['Silver'],Returned,2,8.71,17.42,2026-12-04 04:39:22.653406,2026-12-04 06:39:22.653406
+527,R0528,Creative Studio,Laptop,MacBook Pro 16,o,['Bronze'],Returned,30,1.95,58.5,2026-09-06 04:39:22.653406,2026-09-07 10:39:22.653406
+528,R0529,Maria Santos,Drone,DJI Osmo,o,['Bronze'],Active,26,6.86,178.36,2026-11-23 04:39:22.653406,2026-11-24 06:39:22.653406
+529,R0530,Visual Arts Org,Audio Gear,Shure SM7B,o,['Silver'],Returned,38,9.16,348.08,2026-11-03 04:39:22.653406,2026-11-04 18:39:22.653406
+530,R0531,EventCo,Accessory,External Hard Drive,o,['Bronze'],Returned,15,4.2,63.0,2026-09-09 04:39:22.653406,2026-09-09 19:39:22.653406
+531,R0532,Cinema Lab,Audio Gear,Sony WH-1000XM4,o,['Bronze'],Returned,44,2.91,128.04,2026-12-02 04:39:22.653406,2026-12-04 00:39:22.653406
+532,R0533,Carlo Reyes,Laptop,MacBook Pro 16,o,['Silver'],Returned,61,11.04,673.44,2026-09-24 04:39:22.653406,2026-09-26 17:39:22.653406
+533,R0534,EventCo,Drone,DJI Mavic 3,o,['Bronze'],Returned,9,14.14,127.26,2026-08-24 04:39:22.653406,2026-08-24 13:39:22.653406
+534,R0535,Media Group PH,Camera Gear,Canon EOS R5,o,['Bronze'],Returned,32,5.53,176.96,2026-12-03 04:39:22.653406,2026-12-04 12:39:22.653406
+535,R0536,Skyline Media,Laptop,Lenovo ThinkPad,o,['Silver'],Active,8,14.29,114.32,2026-08-13 04:39:22.653406,2026-08-13 12:39:22.653406
+536,R0537,TechHub Inc.,Audio Gear,Rode NT-USB,o,['Silver'],Returned,62,12.08,748.96,2026-09-01 04:39:22.653406,2026-09-03 18:39:22.653406
+537,R0538,Rudo Association,Audio Gear,Shure SM7B,o,['Bronze'],Returned,7,10.42,72.94,2026-12-07 04:39:22.653406,2026-12-07 11:39:22.653406
+538,R0539,Media Group PH,Laptop,MacBook Pro 16,o,['Bronze'],Cancelled,4,9.57,38.28,2026-06-04 04:39:22.653406,2026-06-04 08:39:22.653406
+539,R0540,EventCo,Laptop,Lenovo ThinkPad,o,['Silver'],Returned,26,7.99,207.74,2026-09-17 04:39:22.653406,2026-09-18 06:39:22.653406
+540,R0541,EventCo,Camera Gear,Fujifilm X-T4,o,['Bronze'],Returned,41,3.71,152.11,2026-05-27 04:39:22.653406,2026-05-28 21:39:22.653406
+541,R0542,Visual Arts Org,Laptop,Lenovo ThinkPad,o,['Bronze'],Returned,12,4.84,58.08,2026-10-01 04:39:22.653406,2026-10-01 16:39:22.653406
+542,R0543,Cinema Lab,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Bronze'],Returned,25,13.27,331.75,2026-09-12 04:39:22.653406,2026-09-13 05:39:22.653406
+543,R0544,Visual Arts Org,Accessory,External Hard Drive,o,['Bronze'],Returned,19,14.67,278.73,2026-08-21 04:39:22.653406,2026-08-21 23:39:22.653406
+544,R0545,Maria Santos,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Silver'],Returned,45,3.96,178.2,2026-09-09 04:39:22.653406,2026-09-11 01:39:22.653406
+545,R0546,Urban Vlogs,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Bronze'],Returned,53,10.39,550.67,2026-07-03 04:39:22.653406,2026-07-05 09:39:22.653406
+546,R0547,Anna Lopez,Drone,DJI Mini 3,o,['Bronze'],Returned,44,9.0,396.0,2026-10-06 04:39:22.653406,2026-10-08 00:39:22.653406
+547,R0548,Rudo Association,Camera Gear,Fujifilm X-T4,o,['Bronze'],Active,22,5.99,131.78,2026-07-08 04:39:22.653406,2026-07-09 02:39:22.653406
+548,R0549,Creative Studio,Action Cam,DJI Action 3,o,['Silver'],Returned,59,10.28,606.52,2026-12-01 04:39:22.653406,2026-12-03 15:39:22.653406
+549,R0550,Bright Films,Drone,DJI Mavic 3,o,['Platinum'],Active,35,4.48,156.8,2026-11-11 04:39:22.653406,2026-11-12 15:39:22.653406
+550,R0551,Cinema Lab,Drone,DJI Mini 3,o,['Bronze'],Returned,63,4.25,267.75,2026-09-25 04:39:22.653406,2026-09-27 19:39:22.653406
+551,R0552,EventCo,Drone,DJI Mini 3,o,['Bronze'],Returned,49,13.22,647.78,2026-10-19 04:39:22.653406,2026-10-21 05:39:22.653406
+552,R0553,Media Group PH,Drone,DJI Mavic 3,o,['Bronze'],Returned,58,11.53,668.74,2026-10-08 04:39:22.653406,2026-10-10 14:39:22.653406
+553,R0554,Media Group PH,Audio Gear,Blue Yeti,o,['Bronze'],Returned,37,6.17,228.29,2026-08-29 04:39:22.653406,2026-08-30 17:39:22.653406
+554,R0555,Visual Arts Org,Laptop,MacBook Pro 16,o,['Silver'],Returned,20,8.32,166.4,2026-07-02 04:39:22.653406,2026-07-03 00:39:22.653406
+555,R0556,TechHub Inc.,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Bronze'],Returned,49,8.44,413.56,2026-08-26 04:39:22.653406,2026-08-28 05:39:22.653406
+556,R0557,Maria Santos,Accessory,Memory Cards,o,['Bronze'],Returned,36,1.9,68.4,2026-08-19 04:39:22.653406,2026-08-20 16:39:22.653406
+557,R0558,Pixel Productions,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Platinum'],Active,66,9.57,631.62,2026-10-24 04:39:22.653406,2026-10-26 22:39:22.653406
+558,R0559,Bright Films,Laptop,Asus ROG,o,['Gold'],Overdue,6,10.34,62.04,2026-09-05 04:39:22.653406,2026-09-05 10:39:22.653406
+559,R0560,TechHub Inc.,Audio Gear,Shure SM7B,o,['Bronze'],Returned,58,13.82,801.56,2026-05-25 04:39:22.653406,2026-05-27 14:39:22.653406
+560,R0561,John Dela Cruz,Accessory,Lens Filters,o,['Bronze'],Returned,3,9.91,29.73,2026-06-22 04:39:22.653406,2026-06-22 07:39:22.653406
+561,R0562,Pixel Productions,Accessory,Manfrotto Tripod,o,['Bronze'],Returned,21,11.4,239.4,2026-08-20 04:39:22.653406,2026-08-21 01:39:22.653406
+562,R0563,Anna Lopez,Action Cam,GoPro Hero 11,o,['Bronze'],Returned,26,11.16,290.16,2026-12-21 04:39:22.653406,2026-12-22 06:39:22.653406
+563,R0564,TechHub Inc.,Action Cam,GoPro Hero 11,o,['Bronze'],Returned,42,4.71,197.82,2026-07-30 04:39:22.653406,2026-07-31 22:39:22.653406
+564,R0565,Pixel Productions,Accessory,Memory Cards,o,['Bronze'],Active,2,3.94,7.88,2026-07-21 04:39:22.653406,2026-07-21 06:39:22.653406
+565,R0566,John Dela Cruz,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Bronze'],Returned,38,8.15,309.7,2026-07-14 04:39:22.653406,2026-07-15 18:39:22.653406
+566,R0567,Urban Vlogs,Accessory,Lens Filters,o,['Bronze'],Cancelled,60,6.97,418.2,2026-05-27 04:39:22.653406,2026-05-29 16:39:22.653406
+567,R0568,Maria Santos,Audio Gear,Rode NT-USB,o,['Bronze'],Returned,2,2.79,5.58,2026-10-05 04:39:22.653406,2026-10-05 06:39:22.653406
+568,R0569,TechHub Inc.,Audio Gear,Rode NT-USB,o,['Gold'],Returned,28,4.98,139.44,2026-12-28 04:39:22.653406,2026-12-29 08:39:22.653406
+569,R0570,Maria Santos,Accessory,External Hard Drive,o,['Silver'],Returned,5,5.89,29.45,2026-10-28 04:39:22.653406,2026-10-28 09:39:22.653406
+570,R0571,Media Group PH,Laptop,Dell XPS 15,o,['Bronze'],Returned,56,6.85,383.6,2026-10-11 04:39:22.653406,2026-10-13 12:39:22.653406
+571,R0572,Cinema Lab,Drone,DJI Osmo,o,['Bronze'],Active,47,4.67,219.49,2026-05-23 04:39:22.653406,2026-05-25 03:39:22.653406
+572,R0573,John Dela Cruz,Action Cam,GoPro Hero 11,o,['Bronze'],Active,67,7.47,500.49,2026-08-01 04:39:22.653406,2026-08-03 23:39:22.653406
+573,R0574,Bright Films,Drone,DJI Mini 3,o,['Silver'],Returned,10,10.54,105.4,2026-08-26 04:39:22.653406,2026-08-26 14:39:22.653406
+574,R0575,Maria Santos,Laptop,Lenovo ThinkPad,o,['Bronze'],Returned,1,7.57,7.57,2026-05-21 04:39:22.653406,2026-05-21 05:39:22.653406
+575,R0576,Urban Vlogs,Audio Gear,Blue Yeti,o,['Silver'],Returned,43,14.31,615.33,2026-07-09 04:39:22.653406,2026-07-10 23:39:22.653406
+576,R0577,John Dela Cruz,Camera Gear,Sony A7 III,o,['Bronze'],Returned,64,6.35,406.4,2026-06-10 04:39:22.653406,2026-06-12 20:39:22.653406
+577,R0578,Pixel Productions,Audio Gear,Sony WH-1000XM4,o,['Gold'],Returned,37,6.32,233.84,2026-12-03 04:39:22.653406,2026-12-04 17:39:22.653406
+578,R0579,Media Group PH,Action Cam,GoPro Hero 11,o,['Bronze'],Active,37,12.05,445.85,2026-09-10 04:39:22.653406,2026-09-11 17:39:22.653406
+579,R0580,EventCo,Camera Gear,Nikon Z6,o,['Silver'],Returned,44,7.53,331.32,2026-09-01 04:39:22.653406,2026-09-03 00:39:22.653406
+580,R0581,Skyline Media,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Silver'],Returned,6,4.28,25.68,2026-11-18 04:39:22.653406,2026-11-18 10:39:22.653406
+581,R0582,Anna Lopez,Accessory,Manfrotto Tripod,o,['Silver'],Returned,20,5.14,102.8,2026-09-20 04:39:22.653406,2026-09-21 00:39:22.653406
+582,R0583,Cinema Lab,Audio Gear,Sony WH-1000XM4,o,['Bronze'],Returned,73,8.67,632.91,2026-06-02 04:39:22.653406,2026-06-05 05:39:22.653406
+583,R0584,Cinema Lab,Audio Gear,Blue Yeti,o,['Bronze'],Returned,26,2.03,52.78,2026-09-09 04:39:22.653406,2026-09-10 06:39:22.653406
+584,R0585,Rudo Association,Laptop,Lenovo ThinkPad,o,['Bronze'],Returned,35,7.6,266.0,2026-07-11 04:39:22.653406,2026-07-12 15:39:22.653406
+585,R0586,Media Group PH,Drone,DJI Osmo,o,['Silver'],Returned,69,2.89,199.41,2026-11-08 04:39:22.653406,2026-11-11 01:39:22.653406
+586,R0587,John Dela Cruz,Audio Gear,Rode NT-USB,o,['Bronze'],Returned,12,3.5,42.0,2026-11-10 04:39:22.653406,2026-11-10 16:39:22.653406
+587,R0588,Cinema Lab,Accessory,Manfrotto Tripod,o,['Bronze'],Cancelled,43,1.73,74.39,2026-12-16 04:39:22.653406,2026-12-17 23:39:22.653406
+588,R0589,EventCo,Accessory,Lens Filters,o,['Bronze'],Returned,50,14.64,732.0,2026-06-21 04:39:22.653406,2026-06-23 06:39:22.653406
+589,R0590,Bright Films,Drone,Autel EVO II,o,['Bronze'],Returned,56,8.46,473.76,2026-11-07 04:39:22.653406,2026-11-09 12:39:22.653406
+590,R0591,Rudo Association,Action Cam,GoPro Hero 11,o,['Platinum'],Active,23,10.5,241.5,2026-08-05 04:39:22.653406,2026-08-06 03:39:22.653406
+591,R0592,Skyline Media,Laptop,Lenovo ThinkPad,o,['Bronze'],Active,23,1.9,43.7,2026-06-27 04:39:22.653406,2026-06-28 03:39:22.653406
+592,R0593,Skyline Media,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Bronze'],Returned,52,11.01,572.52,2026-09-14 04:39:22.653406,2026-09-16 08:39:22.653406
+593,R0594,TechHub Inc.,Camera Gear,Fujifilm X-T4,o,['Bronze'],Returned,8,14.59,116.72,2026-09-19 04:39:22.653406,2026-09-19 12:39:22.653406
+594,R0595,Visual Arts Org,Audio Gear,Shure SM7B,o,['Bronze'],Returned,8,3.61,28.88,2026-08-23 04:39:22.653406,2026-08-23 12:39:22.653406
+595,R0596,Media Group PH,Accessory,Lens Filters,o,['Bronze'],Returned,5,14.51,72.55,2026-11-04 04:39:22.653406,2026-11-04 09:39:22.653406
+596,R0597,Visual Arts Org,Audio Gear,Blue Yeti,o,['Silver'],Returned,34,10.43,354.62,2026-09-09 04:39:22.653406,2026-09-10 14:39:22.653406
+597,R0598,EventCo,Camera Gear,Fujifilm X-T4,o,['Bronze'],Active,43,10.72,460.96,2026-09-04 04:39:22.653406,2026-09-05 23:39:22.653406
+598,R0599,Carlo Reyes,Accessory,Lens Filters,o,['Bronze'],Cancelled,17,12.72,216.24,2026-06-29 04:39:22.653406,2026-06-29 21:39:22.653406
+599,R0600,Anna Lopez,Drone,DJI Mavic 3,o,['Silver'],Active,72,12.24,881.28,2026-11-25 04:39:22.653406,2026-11-28 04:39:22.653406
+600,R0601,TechHub Inc.,Accessory,Lens Filters,o,['Silver'],Returned,33,9.61,317.13,2026-06-13 04:39:22.653406,2026-06-14 13:39:22.653406
+601,R0602,Skyline Media,Action Cam,GoPro Hero 11,o,['Bronze'],Returned,14,6.82,95.48,2026-07-21 04:39:22.653406,2026-07-21 18:39:22.653406
+602,R0603,Urban Vlogs,Action Cam,GoPro Hero 11,o,['Bronze'],Returned,62,10.38,643.56,2026-11-21 04:39:22.653406,2026-11-23 18:39:22.653406
+603,R0604,Anna Lopez,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Bronze'],Active,70,5.79,405.3,2026-10-21 04:39:22.653406,2026-10-24 02:39:22.653406
+604,R0605,Maria Santos,Camera Gear,Fujifilm X-T4,o,['Silver'],Returned,41,14.91,611.31,2026-05-26 04:39:22.653406,2026-05-27 21:39:22.653406
+605,R0606,EventCo,Drone,DJI Mini 3,o,['Silver'],Active,73,2.72,198.56,2026-10-19 04:39:22.653406,2026-10-22 05:39:22.653406
+606,R0607,Urban Vlogs,Laptop,Dell XPS 15,o,['Bronze'],Active,68,10.28,699.04,2026-08-23 04:39:22.653406,2026-08-26 00:39:22.653406
+607,R0608,Creative Studio,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Bronze'],Returned,4,10.51,42.04,2026-11-27 04:39:22.653406,2026-11-27 08:39:22.653406
+608,R0609,Skyline Media,Action Cam,DJI Action 3,o,['Platinum'],Returned,13,12.27,159.51,2026-08-04 04:39:22.653406,2026-08-04 17:39:22.653406
+609,R0610,Creative Studio,Action Cam,DJI Action 3,o,['Bronze'],Returned,1,3.12,3.12,2026-07-06 04:39:22.653406,2026-07-06 05:39:22.653406
+610,R0611,Visual Arts Org,Audio Gear,Sony WH-1000XM4,o,['Bronze'],Returned,71,1.58,112.18,2026-10-03 04:39:22.653406,2026-10-06 03:39:22.653406
+611,R0612,Carlo Reyes,Action Cam,GoPro Hero 11,o,['Bronze'],Cancelled,65,6.45,419.25,2026-11-28 04:39:22.653406,2026-11-30 21:39:22.653406
+612,R0613,Anna Lopez,Drone,DJI Osmo,o,['Bronze'],Returned,15,10.89,163.35,2026-07-12 04:39:22.653406,2026-07-12 19:39:22.653406
+613,R0614,Rudo Association,Drone,DJI Mini 3,o,['Bronze'],Returned,33,4.71,155.43,2026-06-17 04:39:22.653406,2026-06-18 13:39:22.653406
+614,R0615,Pixel Productions,Drone,DJI Mini 3,o,['Bronze'],Active,44,1.7,74.8,2026-05-24 04:39:22.653406,2026-05-26 00:39:22.653406
+615,R0616,John Dela Cruz,Accessory,Memory Cards,o,['Bronze'],Returned,72,10.52,757.44,2026-07-26 04:39:22.653406,2026-07-29 04:39:22.653406
+616,R0617,Anna Lopez,Camera Gear,Sony A7 III,o,['Gold'],Returned,66,7.76,512.16,2026-05-16 04:39:22.653406,2026-05-18 22:39:22.653406
+617,R0618,Bright Films,Action Cam,DJI Action 3,o,['Silver'],Returned,26,14.34,372.84,2026-11-23 04:39:22.653406,2026-11-24 06:39:22.653406
+618,R0619,Creative Studio,Accessory,External Hard Drive,o,['Bronze'],Returned,70,13.84,968.8,2026-12-20 04:39:22.653406,2026-12-23 02:39:22.653406
+619,R0620,Visual Arts Org,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Bronze'],Returned,26,2.97,77.22,2026-09-23 04:39:22.653406,2026-09-24 06:39:22.653406
+620,R0621,Carlo Reyes,Camera Gear,Fujifilm X-T4,o,['Silver'],Overdue,48,9.33,447.84,2026-06-26 04:39:22.653406,2026-06-28 04:39:22.653406
+621,R0622,Media Group PH,Laptop,Asus ROG,o,['Bronze'],Active,15,6.82,102.3,2026-08-08 04:39:22.653406,2026-08-08 19:39:22.653406
+622,R0623,John Dela Cruz,Accessory,Manfrotto Tripod,o,['Bronze'],Returned,70,11.58,810.6,2026-08-29 04:39:22.653406,2026-09-01 02:39:22.653406
+623,R0624,Cinema Lab,Drone,DJI Mavic 3,o,['Silver'],Returned,43,1.75,75.25,2026-10-11 04:39:22.653406,2026-10-12 23:39:22.653406
+624,R0625,EventCo,Action Cam,DJI Action 3,o,['Silver'],Returned,47,2.46,115.62,2026-10-03 04:39:22.653406,2026-10-05 03:39:22.653406
+625,R0626,John Dela Cruz,Camera Gear,Canon EOS R5,o,['Bronze'],Returned,25,10.34,258.5,2026-07-03 04:39:22.653406,2026-07-04 05:39:22.653406
+626,R0627,Visual Arts Org,Accessory,Lens Filters,o,['Bronze'],Returned,15,4.16,62.4,2026-10-01 04:39:22.653406,2026-10-01 19:39:22.653406
+627,R0628,Rudo Association,Audio Gear,Rode NT-USB,o,['Bronze'],Returned,19,2.87,54.53,2026-09-15 04:39:22.653406,2026-09-15 23:39:22.653406
+628,R0629,Urban Vlogs,Accessory,Manfrotto Tripod,o,['Bronze'],Returned,68,4.97,337.96,2026-07-04 04:39:22.653406,2026-07-07 00:39:22.653406
+629,R0630,Pixel Productions,Laptop,Lenovo ThinkPad,o,['Bronze'],Returned,27,14.05,379.35,2026-10-16 04:39:22.653406,2026-10-17 07:39:22.653406
+630,R0631,Media Group PH,Audio Gear,Shure SM7B,o,['Silver'],Returned,35,9.34,326.9,2026-08-27 04:39:22.653406,2026-08-28 15:39:22.653406
+631,R0632,EventCo,Accessory,Memory Cards,o,['Gold'],Returned,36,11.19,402.84,2026-05-15 04:39:22.653406,2026-05-16 16:39:22.653406
+632,R0633,Bright Films,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Bronze'],Active,49,14.69,719.81,2026-08-11 04:39:22.653406,2026-08-13 05:39:22.653406
+633,R0634,Pixel Productions,Camera Gear,Canon EOS R5,o,['Bronze'],Returned,7,10.7,74.9,2026-07-26 04:39:22.653406,2026-07-26 11:39:22.653406
+634,R0635,TechHub Inc.,Drone,DJI Mini 3,o,['Bronze'],Returned,39,8.59,335.01,2026-07-23 04:39:22.653406,2026-07-24 19:39:22.653406
+635,R0636,TechHub Inc.,Accessory,Memory Cards,o,['Bronze'],Returned,63,2.94,185.22,2026-10-30 04:39:22.653406,2026-11-01 19:39:22.653406
+636,R0637,EventCo,Camera Gear,Fujifilm X-T4,o,['Bronze'],Returned,61,4.96,302.56,2026-06-18 04:39:22.653406,2026-06-20 17:39:22.653406
+637,R0638,Bright Films,Drone,Autel EVO II,o,['Bronze'],Returned,68,2.68,182.24,2026-07-06 04:39:22.653406,2026-07-09 00:39:22.653406
+638,R0639,Visual Arts Org,Laptop,MacBook Pro 16,o,['Bronze'],Returned,1,6.54,6.54,2026-11-02 04:39:22.653406,2026-11-02 05:39:22.653406
+639,R0640,Skyline Media,Action Cam,DJI Action 3,o,['Silver'],Returned,47,14.34,673.98,2026-09-09 04:39:22.653406,2026-09-11 03:39:22.653406
+640,R0641,Rudo Association,Audio Gear,Sony WH-1000XM4,o,['Silver'],Returned,22,12.56,276.32,2026-12-13 04:39:22.653406,2026-12-14 02:39:22.653406
+641,R0642,Carlo Reyes,Action Cam,DJI Action 3,o,['Bronze'],Returned,9,12.22,109.98,2026-05-28 04:39:22.653406,2026-05-28 13:39:22.653406
+642,R0643,Media Group PH,Audio Gear,Blue Yeti,o,['Bronze'],Returned,10,3.86,38.6,2026-09-11 04:39:22.653406,2026-09-11 14:39:22.653406
+643,R0644,John Dela Cruz,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Bronze'],Active,42,13.65,573.3,2026-12-07 04:39:22.653406,2026-12-08 22:39:22.653406
+644,R0645,John Dela Cruz,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Bronze'],Active,49,4.7,230.3,2026-06-19 04:39:22.653406,2026-06-21 05:39:22.653406
+645,R0646,Urban Vlogs,Accessory,External Hard Drive,o,['Bronze'],Returned,68,5.21,354.28,2026-06-01 04:39:22.653406,2026-06-04 00:39:22.653406
+646,R0647,EventCo,Accessory,External Hard Drive,o,['Gold'],Returned,60,10.56,633.6,2026-08-10 04:39:22.653406,2026-08-12 16:39:22.653406
+647,R0648,Maria Santos,Accessory,Memory Cards,o,['Bronze'],Returned,18,11.85,213.3,2026-12-01 04:39:22.653406,2026-12-01 22:39:22.653406
+648,R0649,EventCo,Accessory,Manfrotto Tripod,o,['Silver'],Returned,55,9.42,518.1,2026-11-04 04:39:22.653406,2026-11-06 11:39:22.653406
+649,R0650,Maria Santos,Drone,Autel EVO II,o,['Bronze'],Overdue,49,11.45,561.05,2026-12-25 04:39:22.653406,2026-12-27 05:39:22.653406
+650,R0651,Bright Films,Drone,Autel EVO II,o,['Bronze'],Returned,33,4.43,146.19,2026-12-08 04:39:22.653406,2026-12-09 13:39:22.653406
+651,R0652,TechHub Inc.,Laptop,Lenovo ThinkPad,o,['Silver'],Returned,22,1.82,40.04,2026-10-03 04:39:22.653406,2026-10-04 02:39:22.653406
+652,R0653,Visual Arts Org,Audio Gear,Blue Yeti,o,['Bronze'],Returned,35,9.7,339.5,2026-10-20 04:39:22.653406,2026-10-21 15:39:22.653406
+653,R0654,Cinema Lab,Camera Gear,Nikon Z6,o,['Bronze'],Returned,11,4.63,50.93,2026-07-30 04:39:22.653406,2026-07-30 15:39:22.653406
+654,R0655,Bright Films,Action Cam,DJI Action 3,o,['Platinum'],Returned,57,8.21,467.97,2026-05-15 04:39:22.653406,2026-05-17 13:39:22.653406
+655,R0656,Bright Films,Drone,Autel EVO II,o,['Gold'],Returned,64,3.34,213.76,2026-08-06 04:39:22.653406,2026-08-08 20:39:22.653406
+656,R0657,Media Group PH,Camera Gear,Sony A7 III,o,['Bronze'],Returned,18,6.96,125.28,2026-09-08 04:39:22.653406,2026-09-08 22:39:22.653406
+657,R0658,Maria Santos,Drone,DJI Mavic 3,o,['Silver'],Returned,39,11.28,439.92,2026-12-02 04:39:22.653406,2026-12-03 19:39:22.653406
+658,R0659,Anna Lopez,Action Cam,GoPro Hero 11,o,['Bronze'],Returned,24,3.23,77.52,2026-06-01 04:39:22.653406,2026-06-02 04:39:22.653406
+659,R0660,EventCo,Drone,DJI Mavic 3,o,['Bronze'],Returned,68,11.28,767.04,2026-06-24 04:39:22.653406,2026-06-27 00:39:22.653406
+660,R0661,Maria Santos,Accessory,Lens Filters,o,['Bronze'],Returned,32,5.2,166.4,2026-06-18 04:39:22.653406,2026-06-19 12:39:22.653406
+661,R0662,Pixel Productions,Drone,Autel EVO II,o,['Bronze'],Overdue,36,4.09,147.24,2026-09-26 04:39:22.653406,2026-09-27 16:39:22.653406
+662,R0663,Cinema Lab,Accessory,External Hard Drive,o,['Bronze'],Returned,70,6.29,440.3,2026-11-25 04:39:22.653406,2026-11-28 02:39:22.653406
+663,R0664,Pixel Productions,Drone,DJI Mavic 3,o,['Bronze'],Returned,13,8.51,110.63,2026-09-20 04:39:22.653406,2026-09-20 17:39:22.653406
+664,R0665,TechHub Inc.,Audio Gear,Shure SM7B,o,['Bronze'],Returned,60,12.3,738.0,2026-06-09 04:39:22.653406,2026-06-11 16:39:22.653406
+665,R0666,Cinema Lab,Accessory,External Hard Drive,o,['Bronze'],Returned,32,8.79,281.28,2026-12-29 04:39:22.653406,2026-12-30 12:39:22.653406
+666,R0667,Visual Arts Org,Accessory,Manfrotto Tripod,o,['Bronze'],Returned,72,10.29,740.88,2026-06-26 04:39:22.653406,2026-06-29 04:39:22.653406
+667,R0668,Visual Arts Org,Accessory,Manfrotto Tripod,o,['Gold'],Returned,58,6.0,348.0,2026-07-22 04:39:22.653406,2026-07-24 14:39:22.653406
+668,R0669,Anna Lopez,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Bronze'],Returned,2,14.92,29.84,2026-05-15 04:39:22.653406,2026-05-15 06:39:22.653406
+669,R0670,Anna Lopez,Accessory,Manfrotto Tripod,o,['Bronze'],Returned,35,11.36,397.6,2026-06-12 04:39:22.653406,2026-06-13 15:39:22.653406
+670,R0671,Pixel Productions,Camera Gear,Nikon Z6,o,['Silver'],Returned,8,9.34,74.72,2026-11-15 04:39:22.653406,2026-11-15 12:39:22.653406
+671,R0672,Creative Studio,Camera Gear,Canon EOS R5,o,['Silver'],Returned,36,14.48,521.28,2026-12-20 04:39:22.653406,2026-12-21 16:39:22.653406
+672,R0673,Bright Films,Laptop,Asus ROG,o,['Bronze'],Returned,31,11.69,362.39,2026-07-07 04:39:22.653406,2026-07-08 11:39:22.653406
+673,R0674,Pixel Productions,Laptop,Asus ROG,o,['Silver'],Returned,62,7.21,447.02,2026-07-07 04:39:22.653406,2026-07-09 18:39:22.653406
+674,R0675,Creative Studio,Drone,Autel EVO II,o,['Bronze'],Returned,16,1.52,24.32,2026-10-04 04:39:22.653406,2026-10-04 20:39:22.653406
+675,R0676,Pixel Productions,Laptop,Lenovo ThinkPad,o,['Silver'],Returned,12,14.75,177.0,2026-05-16 04:39:22.653406,2026-05-16 16:39:22.653406
+676,R0677,Skyline Media,Action Cam,GoPro Hero 11,o,['Gold'],Returned,16,6.66,106.56,2026-06-05 04:39:22.653406,2026-06-05 20:39:22.653406
+677,R0678,Creative Studio,Camera Gear,Sony A7 III,o,['Bronze'],Active,5,11.45,57.25,2026-08-29 04:39:22.653406,2026-08-29 09:39:22.653406
+678,R0679,Rudo Association,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Bronze'],Cancelled,65,12.87,836.55,2026-10-09 04:39:22.653406,2026-10-11 21:39:22.653406
+679,R0680,Media Group PH,Camera Gear,Sony A7 III,o,['Bronze'],Returned,70,4.97,347.9,2026-11-29 04:39:22.653406,2026-12-02 02:39:22.653406
+680,R0681,Skyline Media,Camera Gear,Canon EOS R5,o,['Bronze'],Returned,32,3.22,103.04,2026-05-29 04:39:22.653406,2026-05-30 12:39:22.653406
+681,R0682,Rudo Association,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Bronze'],Returned,38,3.65,138.7,2026-10-02 04:39:22.653406,2026-10-03 18:39:22.653406
+682,R0683,Carlo Reyes,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Bronze'],Returned,36,5.59,201.24,2026-09-04 04:39:22.653406,2026-09-05 16:39:22.653406
+683,R0684,Pixel Productions,Action Cam,GoPro Hero 11,o,['Bronze'],Returned,66,6.64,438.24,2026-05-15 04:39:22.653406,2026-05-17 22:39:22.653406
+684,R0685,Carlo Reyes,Drone,DJI Osmo,o,['Bronze'],Returned,73,8.38,611.74,2026-07-19 04:39:22.653406,2026-07-22 05:39:22.653406
+685,R0686,Skyline Media,Drone,DJI Osmo,o,['Silver'],Returned,52,5.28,274.56,2026-10-14 04:39:22.653406,2026-10-16 08:39:22.653406
+686,R0687,Bright Films,Accessory,Memory Cards,o,['Bronze'],Returned,68,13.29,903.72,2026-05-19 04:39:22.653406,2026-05-22 00:39:22.653406
+687,R0688,Carlo Reyes,Audio Gear,Shure SM7B,o,['Bronze'],Returned,35,12.11,423.85,2026-10-03 04:39:22.653406,2026-10-04 15:39:22.653406
+688,R0689,Bright Films,Accessory,Memory Cards,o,['Gold'],Cancelled,60,12.99,779.4,2026-05-25 04:39:22.653406,2026-05-27 16:39:22.653406
+689,R0690,Skyline Media,Accessory,Memory Cards,o,['Silver'],Returned,49,3.07,150.43,2026-08-03 04:39:22.653406,2026-08-05 05:39:22.653406
+690,R0691,EventCo,Laptop,Asus ROG,o,['Bronze'],Active,45,6.64,298.8,2026-12-15 04:39:22.653406,2026-12-17 01:39:22.653406
+691,R0692,Anna Lopez,Laptop,MacBook Pro 16,o,['Bronze'],Active,30,11.24,337.2,2026-07-19 04:39:22.653406,2026-07-20 10:39:22.653406
+692,R0693,Skyline Media,Laptop,MacBook Pro 16,o,['Bronze'],Returned,7,5.61,39.27,2026-07-25 04:39:22.653406,2026-07-25 11:39:22.653406
+693,R0694,John Dela Cruz,Action Cam,DJI Action 3,o,['Bronze'],Returned,15,6.94,104.1,2026-07-18 04:39:22.653406,2026-07-18 19:39:22.653406
+694,R0695,Maria Santos,Accessory,Memory Cards,o,['Bronze'],Returned,2,4.52,9.04,2026-12-05 04:39:22.653406,2026-12-05 06:39:22.653406
+695,R0696,TechHub Inc.,Drone,DJI Mini 3,o,['Silver'],Active,20,9.24,184.8,2026-05-23 04:39:22.653406,2026-05-24 00:39:22.653406
+696,R0697,Urban Vlogs,Laptop,Dell XPS 15,o,['Silver'],Overdue,25,9.26,231.5,2026-07-06 04:39:22.653406,2026-07-07 05:39:22.653406
+697,R0698,Pixel Productions,Action Cam,DJI Action 3,o,['Silver'],Cancelled,33,13.96,460.68,2026-05-27 04:39:22.653406,2026-05-28 13:39:22.653406
+698,R0699,Media Group PH,Laptop,Lenovo ThinkPad,o,['Silver'],Returned,65,9.68,629.2,2026-07-06 04:39:22.653406,2026-07-08 21:39:22.653406
+699,R0700,Anna Lopez,Accessory,Memory Cards,o,['Bronze'],Returned,52,8.28,430.56,2026-10-29 04:39:22.653406,2026-10-31 08:39:22.653406
+700,R0701,Creative Studio,Audio Gear,Blue Yeti,o,['Gold'],Returned,6,3.48,20.88,2026-09-07 04:39:22.653406,2026-09-07 10:39:22.653406
+701,R0702,John Dela Cruz,Drone,Autel EVO II,o,['Bronze'],Returned,8,7.96,63.68,2026-11-25 04:39:22.653406,2026-11-25 12:39:22.653406
+702,R0703,Pixel Productions,Drone,Autel EVO II,o,['Gold'],Returned,25,4.64,116.0,2026-11-02 04:39:22.653406,2026-11-03 05:39:22.653406
+703,R0704,TechHub Inc.,Drone,DJI Mini 3,o,['Bronze'],Cancelled,60,11.99,719.4,2026-09-18 04:39:22.653406,2026-09-20 16:39:22.653406
+704,R0705,Anna Lopez,Drone,Autel EVO II,o,['Bronze'],Returned,13,14.14,183.82,2026-06-02 04:39:22.653406,2026-06-02 17:39:22.653406
+705,R0706,Media Group PH,Audio Gear,Rode NT-USB,o,['Bronze'],Returned,18,5.25,94.5,2026-11-20 04:39:22.653406,2026-11-20 22:39:22.653406
+706,R0707,Skyline Media,Drone,DJI Osmo,o,['Silver'],Returned,6,1.5,9.0,2026-06-25 04:39:22.653406,2026-06-25 10:39:22.653406
+707,R0708,Urban Vlogs,Drone,DJI Mavic 3,o,['Bronze'],Active,2,10.28,20.56,2026-12-10 04:39:22.653406,2026-12-10 06:39:22.653406
+708,R0709,Visual Arts Org,Audio Gear,Sony WH-1000XM4,o,['Bronze'],Returned,31,2.33,72.23,2026-12-10 04:39:22.653406,2026-12-11 11:39:22.653406
+709,R0710,Anna Lopez,Accessory,Manfrotto Tripod,o,['Silver'],Returned,34,7.71,262.14,2026-09-20 04:39:22.653406,2026-09-21 14:39:22.653406
+710,R0711,Media Group PH,Audio Gear,Shure SM7B,o,['Bronze'],Returned,11,11.68,128.48,2026-10-19 04:39:22.653406,2026-10-19 15:39:22.653406
+711,R0712,Rudo Association,Laptop,Lenovo ThinkPad,o,['Silver'],Returned,56,5.51,308.56,2026-12-14 04:39:22.653406,2026-12-16 12:39:22.653406
+712,R0713,Pixel Productions,Accessory,Lens Filters,o,['Silver'],Returned,9,3.42,30.78,2026-07-25 04:39:22.653406,2026-07-25 13:39:22.653406
+713,R0714,Visual Arts Org,Audio Gear,Blue Yeti,o,['Bronze'],Returned,28,5.59,156.52,2026-09-05 04:39:22.653406,2026-09-06 08:39:22.653406
+714,R0715,EventCo,Drone,DJI Mavic 3,o,['Bronze'],Returned,7,10.84,75.88,2026-08-18 04:39:22.653406,2026-08-18 11:39:22.653406
+715,R0716,Maria Santos,Camera Gear,Canon EOS R5,o,['Bronze'],Returned,4,10.05,40.2,2026-06-22 04:39:22.653406,2026-06-22 08:39:22.653406
+716,R0717,Pixel Productions,Action Cam,DJI Action 3,o,['Silver'],Active,17,4.64,78.88,2026-09-14 04:39:22.653406,2026-09-14 21:39:22.653406
+717,R0718,Anna Lopez,Laptop,Asus ROG,o,['Bronze'],Active,52,3.85,200.2,2026-10-24 04:39:22.653406,2026-10-26 08:39:22.653406
+718,R0719,Skyline Media,Drone,DJI Mini 3,o,['Bronze'],Returned,38,7.25,275.5,2026-07-15 04:39:22.653406,2026-07-16 18:39:22.653406
+719,R0720,Creative Studio,Camera Gear,Fujifilm X-T4,o,['Bronze'],Returned,63,7.57,476.91,2026-12-26 04:39:22.653406,2026-12-28 19:39:22.653406
+720,R0721,Carlo Reyes,Camera Gear,Canon EOS R5,o,['Gold'],Returned,7,8.59,60.13,2026-12-13 04:39:22.653406,2026-12-13 11:39:22.653406
+721,R0722,TechHub Inc.,Laptop,Dell XPS 15,o,['Bronze'],Returned,14,3.89,54.46,2026-08-07 04:39:22.653406,2026-08-07 18:39:22.653406
+722,R0723,Rudo Association,Drone,DJI Osmo,o,['Bronze'],Active,5,1.65,8.25,2026-09-20 04:39:22.653406,2026-09-20 09:39:22.653406
+723,R0724,Creative Studio,Accessory,Memory Cards,o,['Silver'],Cancelled,62,8.0,496.0,2026-12-29 04:39:22.653406,2026-12-31 18:39:22.653406
+724,R0725,EventCo,Drone,Autel EVO II,o,['Bronze'],Returned,21,11.76,246.96,2026-07-10 04:39:22.653406,2026-07-11 01:39:22.653406
+725,R0726,Creative Studio,Laptop,Asus ROG,o,['Bronze'],Returned,39,9.86,384.54,2026-05-26 04:39:22.653406,2026-05-27 19:39:22.653406
+726,R0727,Carlo Reyes,Laptop,Dell XPS 15,o,['Silver'],Returned,53,12.32,652.96,2026-11-02 04:39:22.653406,2026-11-04 09:39:22.653406
+727,R0728,Carlo Reyes,Drone,DJI Mini 3,o,['Gold'],Returned,32,8.09,258.88,2026-12-26 04:39:22.653406,2026-12-27 12:39:22.653406
+728,R0729,Rudo Association,Audio Gear,Rode NT-USB,o,['Silver'],Returned,60,10.22,613.2,2026-10-09 04:39:22.653406,2026-10-11 16:39:22.653406
+729,R0730,TechHub Inc.,Accessory,Memory Cards,o,['Bronze'],Returned,52,5.09,264.68,2026-09-07 04:39:22.653406,2026-09-09 08:39:22.653406
+730,R0731,EventCo,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Bronze'],Returned,26,3.22,83.72,2026-06-16 04:39:22.653406,2026-06-17 06:39:22.653406
+731,R0732,Creative Studio,Action Cam,GoPro Hero 11,o,['Bronze'],Returned,52,4.79,249.08,2026-08-03 04:39:22.653406,2026-08-05 08:39:22.653406
+732,R0733,TechHub Inc.,Laptop,Asus ROG,o,['Bronze'],Returned,52,13.1,681.2,2026-06-24 04:39:22.653406,2026-06-26 08:39:22.653406
+733,R0734,Carlo Reyes,Audio Gear,Blue Yeti,o,['Bronze'],Returned,21,14.41,302.61,2026-09-03 04:39:22.653406,2026-09-04 01:39:22.653406
+734,R0735,Maria Santos,Accessory,Manfrotto Tripod,o,['Silver'],Returned,64,12.12,775.68,2026-09-27 04:39:22.653406,2026-09-29 20:39:22.653406
+735,R0736,TechHub Inc.,Action Cam,GoPro Hero 11,o,['Bronze'],Returned,41,10.79,442.39,2026-07-12 04:39:22.653406,2026-07-13 21:39:22.653406
+736,R0737,Urban Vlogs,Audio Gear,Rode NT-USB,o,['Silver'],Returned,48,4.94,237.12,2026-05-23 04:39:22.653406,2026-05-25 04:39:22.653406
+737,R0738,Cinema Lab,Laptop,MacBook Pro 16,o,['Bronze'],Returned,58,4.92,285.36,2026-06-03 04:39:22.653406,2026-06-05 14:39:22.653406
+738,R0739,Maria Santos,Accessory,External Hard Drive,o,['Silver'],Active,28,10.1,282.8,2026-06-16 04:39:22.653406,2026-06-17 08:39:22.653406
+739,R0740,Anna Lopez,Camera Gear,Sony A7 III,o,['Bronze'],Returned,8,13.58,108.64,2026-11-29 04:39:22.653406,2026-11-29 12:39:22.653406
+740,R0741,Creative Studio,Audio Gear,Shure SM7B,o,['Platinum'],Returned,49,9.79,479.71,2026-11-17 04:39:22.653406,2026-11-19 05:39:22.653406
+741,R0742,EventCo,Laptop,Dell XPS 15,o,['Bronze'],Returned,45,3.53,158.85,2026-10-20 04:39:22.653406,2026-10-22 01:39:22.653406
+742,R0743,TechHub Inc.,Action Cam,DJI Action 3,o,['Bronze'],Active,44,8.41,370.04,2026-08-22 04:39:22.653406,2026-08-24 00:39:22.653406
+743,R0744,EventCo,Camera Gear,Sony A7 III,o,['Silver'],Returned,8,2.06,16.48,2026-08-08 04:39:22.653406,2026-08-08 12:39:22.653406
+744,R0745,Anna Lopez,Accessory,Manfrotto Tripod,o,['Bronze'],Cancelled,43,10.4,447.2,2026-11-08 04:39:22.653406,2026-11-09 23:39:22.653406
+745,R0746,Skyline Media,Action Cam,DJI Action 3,o,['Bronze'],Returned,24,2.92,70.08,2026-05-30 04:39:22.653406,2026-05-31 04:39:22.653406
+746,R0747,EventCo,Audio Gear,Shure SM7B,o,['Bronze'],Returned,5,8.37,41.85,2026-07-10 04:39:22.653406,2026-07-10 09:39:22.653406
+747,R0748,Urban Vlogs,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Bronze'],Returned,31,5.5,170.5,2026-09-29 04:39:22.653406,2026-09-30 11:39:22.653406
+748,R0749,Urban Vlogs,Accessory,Memory Cards,o,['Bronze'],Returned,52,11.96,621.92,2026-09-25 04:39:22.653406,2026-09-27 08:39:22.653406
+749,R0750,Carlo Reyes,Action Cam,GoPro Hero 11,o,['Bronze'],Returned,28,6.29,176.12,2026-11-15 04:39:22.653406,2026-11-16 08:39:22.653406
+750,R0751,TechHub Inc.,Accessory,External Hard Drive,o,['Silver'],Returned,5,8.92,44.6,2026-08-17 04:39:22.653406,2026-08-17 09:39:22.653406
+751,R0752,John Dela Cruz,Laptop,Dell XPS 15,o,['Bronze'],Returned,8,5.08,40.64,2026-06-20 04:39:22.653406,2026-06-20 12:39:22.653406
+752,R0753,Rudo Association,Laptop,Asus ROG,o,['Bronze'],Active,8,11.88,95.04,2026-10-13 04:39:22.653406,2026-10-13 12:39:22.653406
+753,R0754,Bright Films,Laptop,Dell XPS 15,o,['Bronze'],Active,73,6.66,486.18,2026-11-07 04:39:22.653406,2026-11-10 05:39:22.653406
+754,R0755,Urban Vlogs,Action Cam,DJI Action 3,o,['Bronze'],Returned,67,3.14,210.38,2026-09-16 04:39:22.653406,2026-09-18 23:39:22.653406
+755,R0756,John Dela Cruz,Laptop,MacBook Pro 16,o,['Bronze'],Active,68,11.96,813.28,2026-10-29 04:39:22.653406,2026-11-01 00:39:22.653406
+756,R0757,John Dela Cruz,Camera Gear,Sony A7 III,o,['Bronze'],Returned,62,13.59,842.58,2026-05-23 04:39:22.653406,2026-05-25 18:39:22.653406
+757,R0758,Creative Studio,Audio Gear,Blue Yeti,o,['Bronze'],Returned,21,3.19,66.99,2026-08-12 04:39:22.653406,2026-08-13 01:39:22.653406
+758,R0759,Visual Arts Org,Camera Gear,Canon EOS R5,o,['Silver'],Overdue,2,9.63,19.26,2026-11-10 04:39:22.653406,2026-11-10 06:39:22.653406
+759,R0760,Bright Films,Audio Gear,Shure SM7B,o,['Bronze'],Returned,32,11.6,371.2,2026-06-14 04:39:22.653406,2026-06-15 12:39:22.653406
+760,R0761,Creative Studio,Accessory,Memory Cards,o,['Bronze'],Active,32,10.36,331.52,2026-05-24 04:39:22.653406,2026-05-25 12:39:22.653406
+761,R0762,John Dela Cruz,Drone,DJI Osmo,o,['Bronze'],Returned,10,6.07,60.7,2026-10-28 04:39:22.653406,2026-10-28 14:39:22.653406
+762,R0763,Pixel Productions,Action Cam,GoPro Hero 11,o,['Bronze'],Returned,18,4.53,81.54,2026-10-13 04:39:22.653406,2026-10-13 22:39:22.653406
+763,R0764,EventCo,Camera Gear,Nikon Z6,o,['Bronze'],Active,59,8.93,526.87,2026-12-16 04:39:22.653406,2026-12-18 15:39:22.653406
+764,R0765,Creative Studio,Drone,Autel EVO II,o,['Bronze'],Returned,22,5.2,114.4,2026-12-11 04:39:22.653406,2026-12-12 02:39:22.653406
+765,R0766,Creative Studio,Laptop,Lenovo ThinkPad,o,['Bronze'],Returned,44,4.17,183.48,2026-11-03 04:39:22.653406,2026-11-05 00:39:22.653406
+766,R0767,Pixel Productions,Action Cam,DJI Action 3,o,['Bronze'],Returned,21,5.36,112.56,2026-06-14 04:39:22.653406,2026-06-15 01:39:22.653406
+767,R0768,Bright Films,Accessory,Memory Cards,o,['Bronze'],Cancelled,39,12.93,504.27,2026-11-04 04:39:22.653406,2026-11-05 19:39:22.653406
+768,R0769,Pixel Productions,Camera Gear,Nikon Z6,o,['Gold'],Returned,18,10.09,181.62,2026-10-09 04:39:22.653406,2026-10-09 22:39:22.653406
+769,R0770,TechHub Inc.,Camera Gear,Nikon Z6,o,['Silver'],Returned,8,11.6,92.8,2026-09-25 04:39:22.653406,2026-09-25 12:39:22.653406
+770,R0771,Visual Arts Org,Action Cam,DJI Action 3,o,['Bronze'],Returned,23,10.36,238.28,2026-12-02 04:39:22.653406,2026-12-03 03:39:22.653406
+771,R0772,Bright Films,Drone,DJI Mini 3,o,['Bronze'],Returned,22,14.79,325.38,2026-06-04 04:39:22.653406,2026-06-05 02:39:22.653406
+772,R0773,Pixel Productions,Accessory,External Hard Drive,o,['Silver'],Returned,29,11.33,328.57,2026-05-15 04:39:22.653406,2026-05-16 09:39:22.653406
+773,R0774,Cinema Lab,Drone,Autel EVO II,o,['Bronze'],Returned,29,10.75,311.75,2026-11-09 04:39:22.653406,2026-11-10 09:39:22.653406
+774,R0775,John Dela Cruz,Accessory,External Hard Drive,o,['Silver'],Returned,27,14.53,392.31,2026-12-06 04:39:22.653406,2026-12-07 07:39:22.653406
+775,R0776,Cinema Lab,Audio Gear,Shure SM7B,o,['Bronze'],Overdue,23,12.85,295.55,2026-12-04 04:39:22.653406,2026-12-05 03:39:22.653406
+776,R0777,Rudo Association,Action Cam,DJI Action 3,o,['Bronze'],Returned,22,8.82,194.04,2026-11-18 04:39:22.653406,2026-11-19 02:39:22.653406
+777,R0778,Creative Studio,Drone,DJI Mini 3,o,['Silver'],Returned,56,9.76,546.56,2026-09-08 04:39:22.653406,2026-09-10 12:39:22.653406
+778,R0779,Urban Vlogs,Audio Gear,Blue Yeti,o,['Silver'],Returned,19,3.55,67.45,2026-06-12 04:39:22.653406,2026-06-12 23:39:22.653406
+779,R0780,Bright Films,Drone,DJI Mavic 3,o,['Bronze'],Returned,39,9.29,362.31,2026-06-07 04:39:22.653406,2026-06-08 19:39:22.653406
+780,R0781,John Dela Cruz,Audio Gear,Rode NT-USB,o,['Silver'],Returned,8,7.73,61.84,2026-10-04 04:39:22.653406,2026-10-04 12:39:22.653406
+781,R0782,Creative Studio,Drone,Autel EVO II,o,['Bronze'],Returned,72,4.83,347.76,2026-05-18 04:39:22.653406,2026-05-21 04:39:22.653406
+782,R0783,TechHub Inc.,Accessory,Lens Filters,o,['Bronze'],Returned,3,14.89,44.67,2026-08-25 04:39:22.653406,2026-08-25 07:39:22.653406
+783,R0784,John Dela Cruz,Accessory,Manfrotto Tripod,o,['Bronze'],Returned,64,12.3,787.2,2026-12-16 04:39:22.653406,2026-12-18 20:39:22.653406
+784,R0785,Urban Vlogs,Laptop,MacBook Pro 16,o,['Bronze'],Cancelled,10,11.52,115.2,2026-06-28 04:39:22.653406,2026-06-28 14:39:22.653406
+785,R0786,Media Group PH,Audio Gear,Sony WH-1000XM4,o,['Bronze'],Returned,27,10.79,291.33,2026-09-02 04:39:22.653406,2026-09-03 07:39:22.653406
+786,R0787,John Dela Cruz,Action Cam,GoPro Hero 11,o,['Gold'],Overdue,13,8.77,114.01,2026-10-24 04:39:22.653406,2026-10-24 17:39:22.653406
+787,R0788,Bright Films,Laptop,MacBook Pro 16,o,['Bronze'],Returned,58,1.98,114.84,2026-12-08 04:39:22.653406,2026-12-10 14:39:22.653406
+788,R0789,TechHub Inc.,Drone,DJI Mavic 3,o,['Silver'],Returned,14,11.62,162.68,2026-11-10 04:39:22.653406,2026-11-10 18:39:22.653406
+789,R0790,Anna Lopez,Drone,DJI Osmo,o,['Bronze'],Returned,20,5.91,118.2,2026-12-22 04:39:22.653406,2026-12-23 00:39:22.653406
+790,R0791,Carlo Reyes,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Bronze'],Returned,70,13.33,933.1,2026-08-22 04:39:22.653406,2026-08-25 02:39:22.653406
+791,R0792,EventCo,Audio Gear,Rode NT-USB,o,['Gold'],Returned,58,6.47,375.26,2026-09-15 04:39:22.653406,2026-09-17 14:39:22.653406
+792,R0793,TechHub Inc.,Action Cam,DJI Action 3,o,['Bronze'],Cancelled,4,11.25,45.0,2026-06-06 04:39:22.653406,2026-06-06 08:39:22.653406
+793,R0794,Cinema Lab,Laptop,Asus ROG,o,['Platinum'],Returned,26,6.79,176.54,2026-12-12 04:39:22.653406,2026-12-13 06:39:22.653406
+794,R0795,Rudo Association,Accessory,Manfrotto Tripod,o,['Bronze'],Returned,54,10.89,588.06,2026-10-09 04:39:22.653406,2026-10-11 10:39:22.653406
+795,R0796,Rudo Association,Action Cam,GoPro Hero 11,o,['Bronze'],Returned,38,3.75,142.5,2026-11-17 04:39:22.653406,2026-11-18 18:39:22.653406
+796,R0797,Urban Vlogs,Accessory,Memory Cards,o,['Gold'],Active,57,6.73,383.61,2026-05-30 04:39:22.653406,2026-06-01 13:39:22.653406
+797,R0798,TechHub Inc.,Camera Gear,Nikon Z6,o,['Bronze'],Active,71,7.99,567.29,2026-05-27 04:39:22.653406,2026-05-30 03:39:22.653406
+798,R0799,Creative Studio,Camera Gear,Fujifilm X-T4,o,['Bronze'],Returned,3,2.38,7.14,2026-08-01 04:39:22.653406,2026-08-01 07:39:22.653406
+799,R0800,Media Group PH,Laptop,Lenovo ThinkPad,o,['Bronze'],Returned,58,9.08,526.64,2026-09-22 04:39:22.653406,2026-09-24 14:39:22.653406
+800,R0801,Cinema Lab,Action Cam,GoPro Hero 11,o,['Gold'],Returned,24,10.63,255.12,2026-08-03 04:39:22.653406,2026-08-04 04:39:22.653406
+801,R0802,Visual Arts Org,Drone,Autel EVO II,o,['Bronze'],Overdue,19,5.14,97.66,2026-07-12 04:39:22.653406,2026-07-12 23:39:22.653406
+802,R0803,Maria Santos,Accessory,Manfrotto Tripod,o,['Silver'],Returned,19,8.23,156.37,2026-08-31 04:39:22.653406,2026-08-31 23:39:22.653406
+803,R0804,Carlo Reyes,Audio Gear,Blue Yeti,o,['Bronze'],Returned,22,10.89,239.58,2026-07-28 04:39:22.653406,2026-07-29 02:39:22.653406
+804,R0805,Rudo Association,Drone,DJI Mavic 3,o,['Bronze'],Returned,30,14.76,442.8,2026-09-07 04:39:22.653406,2026-09-08 10:39:22.653406
+805,R0806,EventCo,Drone,DJI Mavic 3,o,['Silver'],Returned,31,12.64,391.84,2026-06-01 04:39:22.653406,2026-06-02 11:39:22.653406
+806,R0807,Skyline Media,Drone,Autel EVO II,o,['Bronze'],Active,48,6.54,313.92,2026-08-15 04:39:22.653406,2026-08-17 04:39:22.653406
+807,R0808,TechHub Inc.,Drone,DJI Mavic 3,o,['Platinum'],Returned,55,11.43,628.65,2026-12-24 04:39:22.653406,2026-12-26 11:39:22.653406
+808,R0809,TechHub Inc.,Laptop,Asus ROG,o,['Gold'],Returned,18,6.51,117.18,2026-09-03 04:39:22.653406,2026-09-03 22:39:22.653406
+809,R0810,Skyline Media,Audio Gear,Blue Yeti,o,['Bronze'],Active,47,14.98,704.06,2026-09-08 04:39:22.653406,2026-09-10 03:39:22.653406
+810,R0811,Skyline Media,Camera Gear,Fujifilm X-T4,o,['Silver'],Returned,45,3.84,172.8,2026-11-27 04:39:22.653406,2026-11-29 01:39:22.653406
+811,R0812,Creative Studio,Accessory,Manfrotto Tripod,o,['Gold'],Returned,4,8.2,32.8,2026-06-29 04:39:22.653406,2026-06-29 08:39:22.653406
+812,R0813,Skyline Media,Drone,Autel EVO II,o,['Silver'],Returned,15,7.03,105.45,2026-07-30 04:39:22.653406,2026-07-30 19:39:22.653406
+813,R0814,Carlo Reyes,Camera Gear,Sony A7 III,o,['Silver'],Active,9,14.33,128.97,2026-07-21 04:39:22.653406,2026-07-21 13:39:22.653406
+814,R0815,Maria Santos,Laptop,Asus ROG,o,['Bronze'],Returned,61,14.73,898.53,2026-05-16 04:39:22.653406,2026-05-18 17:39:22.653406
+815,R0816,Media Group PH,Accessory,Lens Filters,o,['Bronze'],Returned,70,8.49,594.3,2026-08-30 04:39:22.653406,2026-09-02 02:39:22.653406
+816,R0817,Anna Lopez,Accessory,Lens Filters,o,['Bronze'],Returned,51,14.2,724.2,2026-10-30 04:39:22.653406,2026-11-01 07:39:22.653406
+817,R0818,Visual Arts Org,Accessory,Lens Filters,o,['Silver'],Returned,35,7.3,255.5,2026-07-21 04:39:22.653406,2026-07-22 15:39:22.653406
+818,R0819,Skyline Media,Action Cam,GoPro Hero 11,o,['Bronze'],Returned,64,4.01,256.64,2026-07-01 04:39:22.653406,2026-07-03 20:39:22.653406
+819,R0820,Creative Studio,Laptop,MacBook Pro 16,o,['Bronze'],Returned,21,7.69,161.49,2026-05-18 04:39:22.653406,2026-05-19 01:39:22.653406
+820,R0821,Rudo Association,Accessory,External Hard Drive,o,['Bronze'],Returned,70,10.02,701.4,2026-09-16 04:39:22.653406,2026-09-19 02:39:22.653406
+821,R0822,Cinema Lab,Drone,DJI Mavic 3,o,['Bronze'],Returned,39,8.2,319.8,2026-09-19 04:39:22.653406,2026-09-20 19:39:22.653406
+822,R0823,Skyline Media,Laptop,Lenovo ThinkPad,o,['Bronze'],Returned,24,11.35,272.4,2026-07-22 04:39:22.653406,2026-07-23 04:39:22.653406
+823,R0824,Rudo Association,Drone,DJI Mavic 3,o,['Silver'],Returned,41,3.65,149.65,2026-07-12 04:39:22.653406,2026-07-13 21:39:22.653406
+824,R0825,Pixel Productions,Accessory,Manfrotto Tripod,o,['Bronze'],Returned,60,6.88,412.8,2026-08-05 04:39:22.653406,2026-08-07 16:39:22.653406
+825,R0826,Media Group PH,Audio Gear,Blue Yeti,o,['Bronze'],Returned,24,7.87,188.88,2026-12-12 04:39:22.653406,2026-12-13 04:39:22.653406
+826,R0827,Pixel Productions,Accessory,Memory Cards,o,['Bronze'],Returned,30,5.32,159.6,2026-08-27 04:39:22.653406,2026-08-28 10:39:22.653406
+827,R0828,Maria Santos,Laptop,MacBook Pro 16,o,['Bronze'],Active,30,1.99,59.7,2026-09-25 04:39:22.653406,2026-09-26 10:39:22.653406
+828,R0829,John Dela Cruz,Camera Gear,Canon EOS R5,o,['Bronze'],Returned,35,5.22,182.7,2026-05-27 04:39:22.653406,2026-05-28 15:39:22.653406
+829,R0830,Skyline Media,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Bronze'],Returned,10,5.17,51.7,2026-11-11 04:39:22.653406,2026-11-11 14:39:22.653406
+830,R0831,Urban Vlogs,Camera Gear,Canon EOS R5,o,['Bronze'],Returned,70,2.38,166.6,2026-06-27 04:39:22.653406,2026-06-30 02:39:22.653406
+831,R0832,Cinema Lab,Camera Gear,Fujifilm X-T4,o,['Bronze'],Returned,56,2.13,119.28,2026-08-03 04:39:22.653406,2026-08-05 12:39:22.653406
+832,R0833,Creative Studio,Laptop,Lenovo ThinkPad,o,['Bronze'],Returned,57,6.17,351.69,2026-11-07 04:39:22.653406,2026-11-09 13:39:22.653406
+833,R0834,Pixel Productions,Camera Gear,Canon EOS R5,o,['Bronze'],Returned,33,11.92,393.36,2026-07-22 04:39:22.653406,2026-07-23 13:39:22.653406
+834,R0835,Anna Lopez,Action Cam,DJI Action 3,o,['Platinum'],Returned,15,1.79,26.85,2026-12-02 04:39:22.653406,2026-12-02 19:39:22.653406
+835,R0836,Pixel Productions,Laptop,Dell XPS 15,o,['Bronze'],Returned,20,3.23,64.6,2026-11-05 04:39:22.653406,2026-11-06 00:39:22.653406
+836,R0837,Skyline Media,Drone,DJI Mavic 3,o,['Bronze'],Returned,71,6.81,483.51,2026-10-14 04:39:22.653406,2026-10-17 03:39:22.653406
+837,R0838,Skyline Media,Action Cam,GoPro Hero 11,o,['Bronze'],Cancelled,14,11.37,159.18,2026-07-10 04:39:22.653406,2026-07-10 18:39:22.653406
+838,R0839,Creative Studio,Laptop,Lenovo ThinkPad,o,['Silver'],Returned,21,4.96,104.16,2026-09-21 04:39:22.653406,2026-09-22 01:39:22.653406
+839,R0840,Carlo Reyes,Laptop,MacBook Pro 16,o,['Silver'],Returned,37,9.13,337.81,2026-10-07 04:39:22.653406,2026-10-08 17:39:22.653406
+840,R0841,Bright Films,Camera Gear,Nikon Z6,o,['Bronze'],Returned,12,6.22,74.64,2026-10-29 04:39:22.653406,2026-10-29 16:39:22.653406
+841,R0842,Bright Films,Drone,DJI Mavic 3,o,['Silver'],Overdue,33,3.54,116.82,2026-11-25 04:39:22.653406,2026-11-26 13:39:22.653406
+842,R0843,Media Group PH,Action Cam,GoPro Hero 11,o,['Bronze'],Active,71,10.73,761.83,2026-06-15 04:39:22.653406,2026-06-18 03:39:22.653406
+843,R0844,Urban Vlogs,Laptop,Asus ROG,o,['Bronze'],Active,24,3.05,73.2,2026-08-19 04:39:22.653406,2026-08-20 04:39:22.653406
+844,R0845,Bright Films,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Bronze'],Returned,28,11.26,315.28,2026-10-29 04:39:22.653406,2026-10-30 08:39:22.653406
+845,R0846,Maria Santos,Laptop,MacBook Pro 16,o,['Bronze'],Returned,39,11.06,431.34,2026-05-30 04:39:22.653406,2026-05-31 19:39:22.653406
+846,R0847,Pixel Productions,Accessory,Lens Filters,o,['Gold'],Returned,70,4.55,318.5,2026-08-19 04:39:22.653406,2026-08-22 02:39:22.653406
+847,R0848,Skyline Media,Laptop,Lenovo ThinkPad,o,['Bronze'],Returned,65,7.29,473.85,2026-05-18 04:39:22.653406,2026-05-20 21:39:22.653406
+848,R0849,Media Group PH,Drone,DJI Mini 3,o,['Bronze'],Returned,2,10.47,20.94,2026-07-09 04:39:22.653406,2026-07-09 06:39:22.653406
+849,R0850,Urban Vlogs,Laptop,MacBook Pro 16,o,['Bronze'],Returned,66,2.82,186.12,2026-10-04 04:39:22.653406,2026-10-06 22:39:22.653406
+850,R0851,TechHub Inc.,Audio Gear,Sony WH-1000XM4,o,['Bronze'],Returned,51,10.29,524.79,2026-08-07 04:39:22.653406,2026-08-09 07:39:22.653406
+851,R0852,Urban Vlogs,Laptop,Dell XPS 15,o,['Bronze'],Returned,40,3.01,120.4,2026-07-11 04:39:22.653406,2026-07-12 20:39:22.653406
+852,R0853,Media Group PH,Action Cam,GoPro Hero 11,o,['Bronze'],Returned,10,14.7,147.0,2026-07-15 04:39:22.653406,2026-07-15 14:39:22.653406
+853,R0854,Bright Films,Camera Gear,Canon EOS R5,o,['Silver'],Returned,49,4.22,206.78,2026-09-25 04:39:22.653406,2026-09-27 05:39:22.653406
+854,R0855,Rudo Association,Action Cam,DJI Action 3,o,['Bronze'],Returned,21,3.72,78.12,2026-09-17 04:39:22.653406,2026-09-18 01:39:22.653406
+855,R0856,Urban Vlogs,Laptop,Lenovo ThinkPad,o,['Bronze'],Returned,68,11.72,796.96,2026-12-13 04:39:22.653406,2026-12-16 00:39:22.653406
+856,R0857,Pixel Productions,Camera Gear,Canon EOS R5,o,['Bronze'],Returned,15,4.27,64.05,2026-12-12 04:39:22.653406,2026-12-12 19:39:22.653406
+857,R0858,Skyline Media,Laptop,Dell XPS 15,o,['Bronze'],Returned,14,4.72,66.08,2026-10-28 04:39:22.653406,2026-10-28 18:39:22.653406
+858,R0859,Creative Studio,Accessory,Memory Cards,o,['Bronze'],Returned,58,11.63,674.54,2026-09-03 04:39:22.653406,2026-09-05 14:39:22.653406
+859,R0860,John Dela Cruz,Action Cam,GoPro Hero 11,o,['Bronze'],Returned,63,8.96,564.48,2026-09-21 04:39:22.653406,2026-09-23 19:39:22.653406
+860,R0861,Visual Arts Org,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Bronze'],Returned,72,5.31,382.32,2026-06-24 04:39:22.653406,2026-06-27 04:39:22.653406
+861,R0862,Visual Arts Org,Drone,DJI Osmo,o,['Silver'],Returned,6,6.52,39.12,2026-06-05 04:39:22.653406,2026-06-05 10:39:22.653406
+862,R0863,John Dela Cruz,Action Cam,DJI Action 3,o,['Silver'],Returned,50,2.76,138.0,2026-11-26 04:39:22.653406,2026-11-28 06:39:22.653406
+863,R0864,TechHub Inc.,Audio Gear,Blue Yeti,o,['Bronze'],Active,51,4.14,211.14,2026-05-25 04:39:22.653406,2026-05-27 07:39:22.653406
+864,R0865,Maria Santos,Laptop,Asus ROG,o,['Bronze'],Returned,8,5.38,43.04,2026-12-19 04:39:22.653406,2026-12-19 12:39:22.653406
+865,R0866,Bright Films,Audio Gear,Shure SM7B,o,['Bronze'],Active,41,9.3,381.3,2026-08-06 04:39:22.653406,2026-08-07 21:39:22.653406
+866,R0867,Creative Studio,Laptop,Dell XPS 15,o,['Silver'],Active,72,12.27,883.44,2026-06-29 04:39:22.653406,2026-07-02 04:39:22.653406
+867,R0868,Urban Vlogs,Laptop,MacBook Pro 16,o,['Bronze'],Returned,15,13.85,207.75,2026-08-25 04:39:22.653406,2026-08-25 19:39:22.653406
+868,R0869,Creative Studio,Drone,DJI Mavic 3,o,['Bronze'],Returned,42,7.54,316.68,2026-11-27 04:39:22.653406,2026-11-28 22:39:22.653406
+869,R0870,Anna Lopez,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Bronze'],Returned,12,3.74,44.88,2026-08-01 04:39:22.653406,2026-08-01 16:39:22.653406
+870,R0871,EventCo,Drone,DJI Mavic 3,o,['Bronze'],Active,3,6.4,19.2,2026-06-09 04:39:22.653406,2026-06-09 07:39:22.653406
+871,R0872,Bright Films,Accessory,External Hard Drive,o,['Platinum'],Returned,40,8.35,334.0,2026-12-19 04:39:22.653406,2026-12-20 20:39:22.653406
+872,R0873,EventCo,Camera Gear,Canon EOS R5,o,['Bronze'],Returned,1,1.95,1.95,2026-05-21 04:39:22.653406,2026-05-21 05:39:22.653406
+873,R0874,Cinema Lab,Camera Gear,Sony A7 III,o,['Bronze'],Overdue,32,10.33,330.56,2026-08-28 04:39:22.653406,2026-08-29 12:39:22.653406
+874,R0875,EventCo,Camera Gear,Sony A7 III,o,['Bronze'],Returned,4,12.28,49.12,2026-08-31 04:39:22.653406,2026-08-31 08:39:22.653406
+875,R0876,TechHub Inc.,Accessory,External Hard Drive,o,['Silver'],Returned,19,13.41,254.79,2026-05-25 04:39:22.653406,2026-05-25 23:39:22.653406
+876,R0877,Visual Arts Org,Action Cam,DJI Action 3,o,['Bronze'],Cancelled,11,8.32,91.52,2026-05-29 04:39:22.653406,2026-05-29 15:39:22.653406
+877,R0878,Cinema Lab,Accessory,External Hard Drive,o,['Gold'],Returned,1,7.14,7.14,2026-09-09 04:39:22.653406,2026-09-09 05:39:22.653406
+878,R0879,Skyline Media,Camera Gear,Canon EOS R5,o,['Gold'],Active,21,11.29,237.09,2026-10-22 04:39:22.653406,2026-10-23 01:39:22.653406
+879,R0880,Skyline Media,Drone,Autel EVO II,o,['Bronze'],Returned,4,14.96,59.84,2026-12-22 04:39:22.653406,2026-12-22 08:39:22.653406
+880,R0881,EventCo,Audio Gear,Sony WH-1000XM4,o,['Bronze'],Returned,59,3.69,217.71,2026-06-09 04:39:22.653406,2026-06-11 15:39:22.653406
+881,R0882,Maria Santos,Laptop,Asus ROG,o,['Bronze'],Returned,69,9.06,625.14,2026-08-18 04:39:22.653406,2026-08-21 01:39:22.653406
+882,R0883,Skyline Media,Camera Gear,Sony A7 III,o,['Bronze'],Cancelled,68,11.21,762.28,2026-10-22 04:39:22.653406,2026-10-25 00:39:22.653406
+883,R0884,Cinema Lab,Drone,Autel EVO II,o,['Bronze'],Overdue,26,2.57,66.82,2026-09-23 04:39:22.653406,2026-09-24 06:39:22.653406
+884,R0885,Creative Studio,Audio Gear,Blue Yeti,o,['Bronze'],Returned,61,6.05,369.05,2026-05-22 04:39:22.653406,2026-05-24 17:39:22.653406
+885,R0886,Pixel Productions,Accessory,Manfrotto Tripod,o,['Bronze'],Returned,50,3.0,150.0,2026-07-12 04:39:22.653406,2026-07-14 06:39:22.653406
+886,R0887,Rudo Association,Accessory,Memory Cards,o,['Bronze'],Returned,44,14.84,652.96,2026-11-23 04:39:22.653406,2026-11-25 00:39:22.653406
+887,R0888,Skyline Media,Accessory,External Hard Drive,o,['Bronze'],Returned,47,10.3,484.1,2026-11-30 04:39:22.653406,2026-12-02 03:39:22.653406
+888,R0889,Creative Studio,Laptop,Asus ROG,o,['Bronze'],Active,3,13.38,40.14,2026-06-12 04:39:22.653406,2026-06-12 07:39:22.653406
+889,R0890,EventCo,Audio Gear,Shure SM7B,o,['Bronze'],Returned,21,3.02,63.42,2026-12-17 04:39:22.653406,2026-12-18 01:39:22.653406
+890,R0891,Media Group PH,Camera Gear,Fujifilm X-T4,o,['Bronze'],Returned,62,11.21,695.02,2026-10-23 04:39:22.653406,2026-10-25 18:39:22.653406
+891,R0892,Maria Santos,Laptop,Lenovo ThinkPad,o,['Silver'],Returned,52,13.72,713.44,2026-07-03 04:39:22.653406,2026-07-05 08:39:22.653406
+892,R0893,Rudo Association,Accessory,Memory Cards,o,['Bronze'],Returned,47,4.08,191.76,2026-07-27 04:39:22.653406,2026-07-29 03:39:22.653406
+893,R0894,Carlo Reyes,Laptop,MacBook Pro 16,o,['Bronze'],Returned,57,7.38,420.66,2026-09-18 04:39:22.653406,2026-09-20 13:39:22.653406
+894,R0895,Maria Santos,Laptop,Lenovo ThinkPad,o,['Bronze'],Active,22,11.46,252.12,2026-08-29 04:39:22.653406,2026-08-30 02:39:22.653406
+895,R0896,Visual Arts Org,Camera Gear,Sony A7 III,o,['Bronze'],Returned,11,12.89,141.79,2026-08-12 04:39:22.653406,2026-08-12 15:39:22.653406
+896,R0897,Media Group PH,Action Cam,GoPro Hero 11,o,['Bronze'],Active,35,1.92,67.2,2026-09-15 04:39:22.653406,2026-09-16 15:39:22.653406
+897,R0898,Pixel Productions,Camera Gear,Sony A7 III,o,['Bronze'],Returned,16,2.94,47.04,2026-12-26 04:39:22.653406,2026-12-26 20:39:22.653406
+898,R0899,EventCo,Audio Gear,Sony WH-1000XM4,o,['Silver'],Returned,40,1.55,62.0,2026-06-29 04:39:22.653406,2026-06-30 20:39:22.653406
+899,R0900,EventCo,Laptop,MacBook Pro 16,o,['Bronze'],Returned,39,3.76,146.64,2026-10-08 04:39:22.653406,2026-10-09 19:39:22.653406
+900,R0901,Media Group PH,Audio Gear,Rode NT-USB,o,['Bronze'],Returned,1,12.8,12.8,2026-08-08 04:39:22.653406,2026-08-08 05:39:22.653406
+901,R0902,Creative Studio,Laptop,Dell XPS 15,o,['Silver'],Returned,63,6.1,384.3,2026-11-15 04:39:22.653406,2026-11-17 19:39:22.653406
+902,R0903,Creative Studio,Audio Gear,Rode NT-USB,o,['Bronze'],Overdue,25,4.41,110.25,2026-10-03 04:39:22.653406,2026-10-04 05:39:22.653406
+903,R0904,Bright Films,Audio Gear,Rode NT-USB,o,['Bronze'],Active,63,2.42,152.46,2026-07-09 04:39:22.653406,2026-07-11 19:39:22.653406
+904,R0905,Media Group PH,Accessory,External Hard Drive,o,['Bronze'],Returned,53,10.32,546.96,2026-10-02 04:39:22.653406,2026-10-04 09:39:22.653406
+905,R0906,Maria Santos,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Bronze'],Returned,17,11.84,201.28,2026-08-20 04:39:22.653406,2026-08-20 21:39:22.653406
+906,R0907,Anna Lopez,Camera Gear,Canon EOS R5,o,['Bronze'],Returned,6,10.55,63.3,2026-10-11 04:39:22.653406,2026-10-11 10:39:22.653406
+907,R0908,Carlo Reyes,Drone,DJI Mini 3,o,['Bronze'],Returned,59,3.0,177.0,2026-09-10 04:39:22.653406,2026-09-12 15:39:22.653406
+908,R0909,Pixel Productions,Accessory,Lens Filters,o,['Bronze'],Returned,46,7.71,354.66,2026-08-21 04:39:22.653406,2026-08-23 02:39:22.653406
+909,R0910,Visual Arts Org,Audio Gear,Sony WH-1000XM4,o,['Bronze'],Returned,72,3.24,233.28,2026-10-07 04:39:22.653406,2026-10-10 04:39:22.653406
+910,R0911,Visual Arts Org,Camera Gear,Fujifilm X-T4,o,['Silver'],Returned,30,12.33,369.9,2026-08-05 04:39:22.653406,2026-08-06 10:39:22.653406
+911,R0912,Maria Santos,Laptop,Lenovo ThinkPad,o,['Bronze'],Returned,25,7.19,179.75,2026-05-27 04:39:22.653406,2026-05-28 05:39:22.653406
+912,R0913,Carlo Reyes,Laptop,MacBook Pro 16,o,['Bronze'],Returned,26,14.54,378.04,2026-10-10 04:39:22.653406,2026-10-11 06:39:22.653406
+913,R0914,Maria Santos,Drone,Autel EVO II,o,['Silver'],Returned,48,11.05,530.4,2026-08-31 04:39:22.653406,2026-09-02 04:39:22.653406
+914,R0915,Visual Arts Org,Drone,DJI Osmo,o,['Bronze'],Returned,51,12.65,645.15,2026-06-01 04:39:22.653406,2026-06-03 07:39:22.653406
+915,R0916,Urban Vlogs,Accessory,Memory Cards,o,['Bronze'],Active,73,12.83,936.59,2026-11-02 04:39:22.653406,2026-11-05 05:39:22.653406
+916,R0917,Visual Arts Org,Action Cam,GoPro Hero 11,o,['Silver'],Returned,71,9.89,702.19,2026-07-25 04:39:22.653406,2026-07-28 03:39:22.653406
+917,R0918,Creative Studio,Audio Gear,Shure SM7B,o,['Silver'],Returned,19,13.28,252.32,2026-10-02 04:39:22.653406,2026-10-02 23:39:22.653406
+918,R0919,Rudo Association,Camera Gear,Sony A7 III,o,['Bronze'],Returned,38,3.12,118.56,2026-10-24 04:39:22.653406,2026-10-25 18:39:22.653406
+919,R0920,EventCo,Laptop,Lenovo ThinkPad,o,['Platinum'],Returned,40,5.05,202.0,2026-05-22 04:39:22.653406,2026-05-23 20:39:22.653406
+920,R0921,Bright Films,Action Cam,GoPro Hero 11,o,['Silver'],Active,64,9.16,586.24,2026-07-04 04:39:22.653406,2026-07-06 20:39:22.653406
+921,R0922,Maria Santos,Laptop,Dell XPS 15,o,['Bronze'],Returned,14,9.58,134.12,2026-12-26 04:39:22.653406,2026-12-26 18:39:22.653406
+922,R0923,EventCo,Audio Gear,Shure SM7B,o,['Bronze'],Returned,59,11.36,670.24,2026-06-23 04:39:22.653406,2026-06-25 15:39:22.653406
+923,R0924,Maria Santos,Action Cam,GoPro Hero 11,o,['Platinum'],Returned,68,2.37,161.16,2026-12-19 04:39:22.653406,2026-12-22 00:39:22.653406
+924,R0925,Anna Lopez,Drone,Autel EVO II,o,['Bronze'],Returned,8,13.34,106.72,2026-09-15 04:39:22.653406,2026-09-15 12:39:22.653406
+925,R0926,Rudo Association,Audio Gear,Shure SM7B,o,['Silver'],Returned,41,14.85,608.85,2026-11-12 04:39:22.653406,2026-11-13 21:39:22.653406
+926,R0927,TechHub Inc.,Audio Gear,Shure SM7B,o,['Bronze'],Returned,16,4.73,75.68,2026-09-03 04:39:22.653406,2026-09-03 20:39:22.653406
+927,R0928,Skyline Media,Camera Gear,Canon EOS R5,o,['Bronze'],Returned,48,1.97,94.56,2026-06-17 04:39:22.653406,2026-06-19 04:39:22.653406
+928,R0929,TechHub Inc.,Accessory,Manfrotto Tripod,o,['Bronze'],Returned,11,14.94,164.34,2026-07-02 04:39:22.653406,2026-07-02 15:39:22.653406
+929,R0930,Media Group PH,Laptop,MacBook Pro 16,o,['Silver'],Returned,21,2.36,49.56,2026-06-02 04:39:22.653406,2026-06-03 01:39:22.653406
+930,R0931,Pixel Productions,Camera Gear,Fujifilm X-T4,o,['Bronze'],Active,67,8.09,542.03,2026-11-30 04:39:22.653406,2026-12-02 23:39:22.653406
+931,R0932,Anna Lopez,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Bronze'],Cancelled,61,1.94,118.34,2026-06-17 04:39:22.653406,2026-06-19 17:39:22.653406
+932,R0933,Cinema Lab,Drone,DJI Mini 3,o,['Bronze'],Returned,65,1.84,119.6,2026-08-08 04:39:22.653406,2026-08-10 21:39:22.653406
+933,R0934,Maria Santos,Camera Gear,Nikon Z6,o,['Bronze'],Returned,47,2.61,122.67,2026-11-11 04:39:22.653406,2026-11-13 03:39:22.653406
+934,R0935,Visual Arts Org,Audio Gear,Sony WH-1000XM4,o,['Silver'],Returned,46,11.95,549.7,2026-08-26 04:39:22.653406,2026-08-28 02:39:22.653406
+935,R0936,Urban Vlogs,Accessory,External Hard Drive,o,['Bronze'],Active,19,13.55,257.45,2026-08-14 04:39:22.653406,2026-08-14 23:39:22.653406
+936,R0937,Visual Arts Org,Camera Gear,Sony A7 III,o,['Bronze'],Active,22,9.7,213.4,2026-07-03 04:39:22.653406,2026-07-04 02:39:22.653406
+937,R0938,TechHub Inc.,Audio Gear,Sony WH-1000XM4,o,['Bronze'],Returned,38,9.49,360.62,2026-10-17 04:39:22.653406,2026-10-18 18:39:22.653406
+938,R0939,Pixel Productions,Drone,DJI Osmo,o,['Bronze'],Returned,51,4.71,240.21,2026-11-28 04:39:22.653406,2026-11-30 07:39:22.653406
+939,R0940,Anna Lopez,Laptop,Lenovo ThinkPad,o,['Bronze'],Returned,28,4.66,130.48,2026-07-28 04:39:22.653406,2026-07-29 08:39:22.653406
+940,R0941,Pixel Productions,Accessory,Manfrotto Tripod,o,['Bronze'],Returned,45,14.61,657.45,2026-11-23 04:39:22.653406,2026-11-25 01:39:22.653406
+941,R0942,TechHub Inc.,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Silver'],Returned,34,7.88,267.92,2026-08-26 04:39:22.653406,2026-08-27 14:39:22.653406
+942,R0943,Media Group PH,Action Cam,DJI Action 3,o,['Bronze'],Returned,1,5.13,5.13,2026-10-26 04:39:22.653406,2026-10-26 05:39:22.653406
+943,R0944,Carlo Reyes,Action Cam,DJI Action 3,o,['Bronze'],Returned,6,13.53,81.18,2026-12-09 04:39:22.653406,2026-12-09 10:39:22.653406
+944,R0945,John Dela Cruz,Audio Gear,Shure SM7B,o,['Silver'],Returned,17,2.04,34.68,2026-05-19 04:39:22.653406,2026-05-19 21:39:22.653406
+945,R0946,John Dela Cruz,Audio Gear,Shure SM7B,o,['Bronze'],Returned,27,3.39,91.53,2026-09-14 04:39:22.653406,2026-09-15 07:39:22.653406
+946,R0947,TechHub Inc.,Drone,DJI Mini 3,o,['Bronze'],Returned,65,7.58,492.7,2026-08-30 04:39:22.653406,2026-09-01 21:39:22.653406
+947,R0948,Anna Lopez,Audio Gear,Sony WH-1000XM4,o,['Bronze'],Returned,40,7.84,313.6,2026-11-05 04:39:22.653406,2026-11-06 20:39:22.653406
+948,R0949,TechHub Inc.,Audio Gear,Sony WH-1000XM4,o,['Bronze'],Returned,56,9.48,530.88,2026-11-18 04:39:22.653406,2026-11-20 12:39:22.653406
+949,R0950,EventCo,Action Cam,GoPro Hero 11,o,['Bronze'],Returned,49,1.6,78.4,2026-11-19 04:39:22.653406,2026-11-21 05:39:22.653406
+950,R0951,Rudo Association,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Bronze'],Returned,8,2.0,16.0,2026-09-14 04:39:22.653406,2026-09-14 12:39:22.653406
+951,R0952,Urban Vlogs,Audio Gear,Sony WH-1000XM4,o,['Bronze'],Active,39,12.33,480.87,2026-11-06 04:39:22.653406,2026-11-07 19:39:22.653406
+952,R0953,Visual Arts Org,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Silver'],Cancelled,64,8.42,538.88,2026-08-28 04:39:22.653406,2026-08-30 20:39:22.653406
+953,R0954,Cinema Lab,Camera Gear,Fujifilm X-T4,o,['Silver'],Returned,54,14.08,760.32,2026-05-22 04:39:22.653406,2026-05-24 10:39:22.653406
+954,R0955,Skyline Media,Laptop,MacBook Pro 16,o,['Bronze'],Returned,37,5.34,197.58,2026-05-30 04:39:22.653406,2026-05-31 17:39:22.653406
+955,R0956,Visual Arts Org,Drone,DJI Mavic 3,o,['Bronze'],Cancelled,21,6.16,129.36,2026-10-27 04:39:22.653406,2026-10-28 01:39:22.653406
+956,R0957,Anna Lopez,Audio Gear,Shure SM7B,o,['Silver'],Active,55,13.3,731.5,2026-10-01 04:39:22.653406,2026-10-03 11:39:22.653406
+957,R0958,Media Group PH,Camera Gear,Fujifilm X-T4,o,['Bronze'],Returned,64,10.98,702.72,2026-10-07 04:39:22.653406,2026-10-09 20:39:22.653406
+958,R0959,TechHub Inc.,Action Cam,DJI Action 3,o,['Bronze'],Returned,11,3.28,36.08,2026-06-28 04:39:22.653406,2026-06-28 15:39:22.653406
+959,R0960,Media Group PH,Camera Gear,Canon EOS R5,o,['Gold'],Returned,45,6.83,307.35,2026-08-29 04:39:22.653406,2026-08-31 01:39:22.653406
+960,R0961,Rudo Association,Action Cam,"Insta360 X3, Dji Pocket 2",o,['Gold'],Returned,19,7.05,133.95,2026-11-29 04:39:22.653406,2026-11-29 23:39:22.653406
+961,R0962,Urban Vlogs,Audio Gear,Sony WH-1000XM4,o,['Bronze'],Returned,61,11.14,679.54,2026-05-25 04:39:22.653406,2026-05-27 17:39:22.653406
+962,R0963,Anna Lopez,Action Cam,GoPro Hero 11,o,['Bronze'],Returned,61,5.68,346.48,2026-06-27 04:39:22.653406,2026-06-29 17:39:22.653406
+963,R0964,Urban Vlogs,Laptop,Dell XPS 15,o,['Silver'],Active,69,1.52,104.88,2026-08-12 04:39:22.653406,2026-08-15 01:39:22.653406
+964,R0965,Visual Arts Org,Camera Gear,Nikon Z6,o,['Bronze'],Returned,46,2.19,100.74,2026-11-04 04:39:22.653406,2026-11-06 02:39:22.653406
+965,R0966,Bright Films,Camera Gear,Nikon Z6,o,['Bronze'],Returned,49,9.65,472.85,2026-08-03 04:39:22.653406,2026-08-05 05:39:22.653406
+966,R0967,Bright Films,Drone,DJI Mavic 3,o,['Bronze'],Returned,18,3.05,54.9,2026-12-21 04:39:22.653406,2026-12-21 22:39:22.653406
+967,R0968,Urban Vlogs,Accessory,Lens Filters,o,['Bronze'],Returned,33,7.66,252.78,2026-08-03 04:39:22.653406,2026-08-04 13:39:22.653406
+968,R0969,Carlo Reyes,Action Cam,DJI Action 3,o,['Bronze'],Returned,19,9.55,181.45,2026-10-28 04:39:22.653406,2026-10-28 23:39:22.653406
+969,R0970,Media Group PH,Accessory,Manfrotto Tripod,o,['Silver'],Returned,15,11.62,174.3,2026-05-15 04:39:22.653406,2026-05-15 19:39:22.653406
+970,R0971,TechHub Inc.,Action Cam,GoPro Hero 11,o,['Gold'],Returned,63,10.22,643.86,2026-12-01 04:39:22.653406,2026-12-03 19:39:22.653406
+971,R0972,John Dela Cruz,Laptop,MacBook Pro 16,o,['Bronze'],Returned,66,13.49,890.34,2026-12-04 04:39:22.653406,2026-12-06 22:39:22.653406
+972,R0973,Creative Studio,Drone,DJI Mavic 3,o,['Silver'],Returned,10,8.28,82.8,2026-07-03 04:39:22.653406,2026-07-03 14:39:22.653406
+973,R0974,Bright Films,Drone,Autel EVO II,o,['Bronze'],Returned,73,9.77,713.21,2026-06-10 04:39:22.653406,2026-06-13 05:39:22.653406
+974,R0975,Rudo Association,Drone,DJI Osmo,o,['Bronze'],Returned,3,11.27,33.81,2026-10-15 04:39:22.653406,2026-10-15 07:39:22.653406
+975,R0976,Media Group PH,Laptop,Lenovo ThinkPad,o,['Bronze'],Returned,2,8.65,17.3,2026-09-21 04:39:22.653406,2026-09-21 06:39:22.653406
+976,R0977,Urban Vlogs,Laptop,Dell XPS 15,o,['Platinum'],Returned,16,14.88,238.08,2026-05-15 04:39:22.653406,2026-05-15 20:39:22.653406
+977,R0978,Bright Films,Camera Gear,Sony A7 III,o,['Bronze'],Cancelled,41,7.2,295.2,2026-10-23 04:39:22.653406,2026-10-24 21:39:22.653406
+978,R0979,Maria Santos,Drone,DJI Mini 3,o,['Bronze'],Returned,65,2.64,171.6,2026-12-06 04:39:22.653406,2026-12-08 21:39:22.653406
+979,R0980,Media Group PH,Laptop,Dell XPS 15,o,['Bronze'],Returned,62,9.04,560.48,2026-12-22 04:39:22.653406,2026-12-24 18:39:22.653406
+980,R0981,Bright Films,Camera Gear,Nikon Z6,o,['Platinum'],Returned,25,11.34,283.5,2026-06-20 04:39:22.653406,2026-06-21 05:39:22.653406
+981,R0982,John Dela Cruz,Accessory,Memory Cards,o,['Silver'],Overdue,28,6.73,188.44,2026-08-28 04:39:22.653406,2026-08-29 08:39:22.653406
+982,R0983,Maria Santos,Audio Gear,Rode NT-USB,o,['Bronze'],Cancelled,18,6.95,125.1,2026-11-02 04:39:22.653406,2026-11-02 22:39:22.653406
+983,R0984,Media Group PH,Action Cam,DJI Action 3,o,['Silver'],Returned,73,5.64,411.72,2026-09-12 04:39:22.653406,2026-09-15 05:39:22.653406
+984,R0985,Bright Films,Action Cam,DJI Action 3,o,['Bronze'],Overdue,30,7.53,225.9,2026-08-19 04:39:22.653406,2026-08-20 10:39:22.653406
+985,R0986,Carlo Reyes,Accessory,Manfrotto Tripod,o,['Bronze'],Returned,32,12.6,403.2,2026-10-16 04:39:22.653406,2026-10-17 12:39:22.653406
+986,R0987,Bright Films,Laptop,MacBook Pro 16,o,['Bronze'],Returned,44,13.87,610.28,2026-07-15 04:39:22.653406,2026-07-17 00:39:22.653406
+987,R0988,TechHub Inc.,Drone,DJI Mini 3,o,['Bronze'],Returned,23,5.8,133.4,2026-06-30 04:39:22.653406,2026-07-01 03:39:22.653406
+988,R0989,Creative Studio,Action Cam,GoPro Hero 11,o,['Bronze'],Returned,32,6.51,208.32,2026-07-09 04:39:22.653406,2026-07-10 12:39:22.653406
+989,R0990,Visual Arts Org,Accessory,Manfrotto Tripod,o,['Silver'],Returned,33,8.6,283.8,2026-06-16 04:39:22.653406,2026-06-17 13:39:22.653406
+990,R0991,Bright Films,Laptop,Asus ROG,o,['Bronze'],Returned,56,3.74,209.44,2026-05-20 04:39:22.653406,2026-05-22 12:39:22.653406
+991,R0992,TechHub Inc.,Audio Gear,Shure SM7B,o,['Bronze'],Active,68,2.1,142.8,2026-07-17 04:39:22.653406,2026-07-20 00:39:22.653406
+992,R0993,Skyline Media,Action Cam,DJI Action 3,o,['Bronze'],Active,65,14.28,928.2,2026-06-01 04:39:22.653406,2026-06-03 21:39:22.653406
+993,R0994,Carlo Reyes,Drone,DJI Mavic 3,o,['Bronze'],Cancelled,29,8.48,245.92,2026-10-06 04:39:22.653406,2026-10-07 09:39:22.653406
+994,R0995,John Dela Cruz,Accessory,External Hard Drive,o,['Bronze'],Returned,35,6.1,213.5,2026-12-22 04:39:22.653406,2026-12-23 15:39:22.653406
+995,R0996,Skyline Media,Drone,Autel EVO II,o,['Bronze'],Returned,11,5.7,62.7,2026-06-20 04:39:22.653406,2026-06-20 15:39:22.653406
+996,R0997,Rudo Association,Accessory,External Hard Drive,o,['Bronze'],Returned,64,9.68,619.52,2026-10-22 04:39:22.653406,2026-10-24 20:39:22.653406
+997,R0998,Rudo Association,Audio Gear,Sony WH-1000XM4,o,['Platinum'],Returned,48,4.44,213.12,2026-12-03 04:39:22.653406,2026-12-05 04:39:22.653406
+998,R0999,John Dela Cruz,Action Cam,DJI Action 3,o,['Gold'],Returned,65,2.92,189.8,2026-09-03 04:39:22.653406,2026-09-05 21:39:22.653406
+999,R1000,Rudo Association,Action Cam,GoPro Hero 11,o,['Platinum'],Returned,50,8.06,403.0,2026-09-10 04:39:22.653406,2026-09-12 06:39:22.653406
